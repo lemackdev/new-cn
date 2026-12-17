@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/production-project.schema.json",
+  "title": "Production project",
+  "description": "Tracks a pilot, series or season through the production lifecycle. Stages may go backwards and projects may end in cancelled. currentStage must equal the stage of the latest milestone.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "animatedSeriesId",
+    "scope",
+    "currentStage",
+    "milestones"
+  ],
+  "properties": {
+    "animatedSeriesId": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "scope": {
+      "enum": [
+        "series",
+        "pilot",
+        "season"
+      ]
+    },
+    "seasonId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "currentStage": {
+      "$ref": "common.schema.json#/$defs/productionStage"
+    },
+    "milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "stage",
+          "date",
+          "sources"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "stage": {
+            "$ref": "common.schema.json#/$defs/productionStage"
+          },
+          "date": {
+            "$ref": "common.schema.json#/$defs/isoDate"
+          },
+          "movement": {
+            "enum": [
+              "advance",
+              "return",
+              "lateral"
+            ]
+          },
+          "note": {
+            "$ref": "common.schema.json#/$defs/maybeString"
+          },
+          "sources": {
+            "$ref": "common.schema.json#/$defs/sourceRefs"
+          }
+        }
+      }
+    }
+  },
+  "unevaluatedProperties": false
+}

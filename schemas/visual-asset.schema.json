@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/visual-asset.schema.json",
+  "title": "Visual asset metadata",
+  "description": "Generated does not mean official: only approvalStatus=approved is canonical design. Never overwrite an approved asset; add a new version with supersedes.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "assetType",
+    "path",
+    "approvalStatus",
+    "version",
+    "createdAt",
+    "entityRefs"
+  ],
+  "properties": {
+    "entityRefs": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "animatedSeriesId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "assetType": {
+      "enum": [
+        "logo",
+        "branding",
+        "character-portrait",
+        "model-sheet",
+        "expression",
+        "turnaround",
+        "pose",
+        "background",
+        "prop",
+        "storyboard",
+        "title-card",
+        "promotional",
+        "concept-art",
+        "location",
+        "organization",
+        "other"
+      ]
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^(assets|archive/retired-assets)/[^\\\\]+$"
+    },
+    "sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "approvalStatus": {
+      "enum": [
+        "approved",
+        "draft",
+        "experimental",
+        "rejected",
+        "retired"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "createdAt": {
+      "$ref": "common.schema.json#/$defs/isoDate"
+    },
+    "supersedes": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "continuityNotes": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    }
+  },
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,46 @@
+name: Validate canon
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'schemas/**'
+      - 'index/**'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
+      - '.github/workflows/validate.yml'
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'schemas/**'
+      - 'index/**'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
+      - '.github/workflows/validate.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Canon validation (includes index freshness)
+        run: npm run canon:validate
+      - run: npm run typecheck
+      - run: npm test

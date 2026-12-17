@@ -1,0 +1,249 @@
+{
+  "documentId": "synthetic-fixture-document",
+  "revisionId": "synthetic-rev-1",
+  "title": "SYNTHETIC FIXTURE - not canon",
+  "body": {
+    "content": [
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "HEADING_1"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Episódio 001: SINTÉTICO A\n"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "15 de março de 2027, segunda-feira, 9h30\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Local Sintético A.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Texto sintético com *ênfase*.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "10h15\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Mais texto sintético.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "HEADING_1"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Episódio 002: SINTÉTICO B\n"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "16 de março de 2027, terça-feira, 14h\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Local Sintético B.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Outro texto sintético.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "HEADING_1"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Episódio 004: SINTÉTICO D\n"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "18 de março de 2027, quinta-feira, 8h\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Local Sintético D.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "paragraph": {
+          "paragraphStyle": {
+            "namedStyleType": "NORMAL_TEXT"
+          },
+          "elements": [
+            {
+              "textRun": {
+                "content": "Episódio 3 ausente de propósito.\n",
+                "textStyle": {
+                  "bold": false,
+                  "italic": false
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

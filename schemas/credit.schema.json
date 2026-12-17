@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/credit.schema.json",
+  "title": "Credit",
+  "description": "A person credited for a role on a subject (series, season, episode).",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "personId",
+    "role",
+    "subjectId"
+  ],
+  "properties": {
+    "personId": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "role": {
+      "type": "string"
+    },
+    "subjectId": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "from": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "to": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    }
+  },
+  "unevaluatedProperties": false
+}

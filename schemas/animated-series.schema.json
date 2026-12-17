@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/animated-series.schema.json",
+  "title": "Animated series (inner universe root)",
+  "description": "An animated series created inside the outer universe. Its ID is the namespace for every animated-* record of that series. Series do not share genre, format, schedule or style.",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/recordBase" }],
+  "required": ["officialTitle"],
+  "properties": {
+    "officialTitle": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "workingTitles": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "generation": { "type": ["integer", "null"], "minimum": 1 },
+    "creatorIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "writerIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "studioIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "genre": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "premise": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "targetAudience": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "episodeFormat": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "animationTechnique": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "visualIdentity": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "writingPhilosophy": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "humor": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "musicalIdentity": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "universeRules": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "mainCharacterIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "supportingCharacterIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "productionStatus": {
+      "oneOf": [{ "$ref": "common.schema.json#/$defs/productionStage" }, { "const": "TBD" }]
+    },
+    "announcementDate": { "$ref": "common.schema.json#/$defs/dateOrUnknown", "description": "Outer-universe date." },
+    "premiereDate": { "$ref": "common.schema.json#/$defs/dateOrUnknown", "description": "Outer-universe broadcast date." },
+    "seasonIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "logoAssetIds": { "$ref": "common.schema.json#/$defs/idArray" }
+  },
+  "unevaluatedProperties": false
+}

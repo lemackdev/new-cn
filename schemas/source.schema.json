@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/source.schema.json",
+  "title": "Source record",
+  "description": "Public provenance for decisions that are not episodes: user decisions, Universe Bible entries, approved visual references. Private material is never recorded here beyond its existence.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "sourceType",
+    "title",
+    "date",
+    "visibility"
+  ],
+  "properties": {
+    "sourceType": {
+      "enum": [
+        "user-decision",
+        "universe-bible",
+        "visual-reference",
+        "google-doc",
+        "other-verified"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "description": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "location": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "visibility": {
+      "const": "public"
+    }
+  },
+  "unevaluatedProperties": false
+}

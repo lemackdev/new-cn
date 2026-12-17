@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/contract.schema.json",
+  "title": "Contract",
+  "description": "Fictional contract between parties.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "partyIds",
+    "contractType",
+    "status"
+  ],
+  "properties": {
+    "partyIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "common.schema.json#/$defs/stableId"
+      }
+    },
+    "subjectIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "contractType": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "negotiating",
+        "signed",
+        "active",
+        "expired",
+        "terminated",
+        "breached"
+      ]
+    },
+    "signedDate": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "startDate": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "endDate": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "terms": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "assertionType": {
+      "$ref": "common.schema.json#/$defs/assertionType"
+    }
+  },
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,30 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.validate.log
+coverage/
+.DS_Store
+Thumbs.db
+
+# Credentials (never commit)
+credentials*.json
+service-account*.json
+*.pem
+*.key
+
+# Private material: real-world reference photos and anything identifying a real person.
+# Keep these OUTSIDE the repository whenever possible.
+private/
+**/private/
+*.private.*
+reference-photos/
+
+# Local import reports
+.import-reports/
+
+# Website build output
+website/.next/
+website/out/
+website/node_modules/

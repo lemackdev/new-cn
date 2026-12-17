@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/award.schema.json",
+  "title": "Award",
+  "description": "An award edition entry.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "name",
+    "result"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "awardingOrganizationId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "category": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "result": {
+      "enum": [
+        "nominated",
+        "won",
+        "withdrawn",
+        "pending"
+      ]
+    },
+    "nomineeIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "winnerIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    }
+  },
+  "unevaluatedProperties": false
+}

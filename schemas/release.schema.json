@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/release.schema.json",
+  "title": "Release",
+  "description": "A broadcast or distribution event (outer-universe date).",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "animatedSeriesId",
+    "releaseType",
+    "releaseDate"
+  ],
+  "properties": {
+    "animatedSeriesId": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "animatedEpisodeId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "seasonId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "releaseType": {
+      "enum": [
+        "premiere",
+        "rerun",
+        "streaming",
+        "home-media",
+        "preview",
+        "other"
+      ]
+    },
+    "platform": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "region": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "releaseDate": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    }
+  },
+  "unevaluatedProperties": false
+}

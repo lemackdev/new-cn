@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/common.schema.json",
+  "title": "Fora do Quadro common definitions",
+  "description": "Shared definitions. Unknown values are null or the literal \"TBD\"; they are never invented.",
+  "$defs": {
+    "stableId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Stable lowercase kebab-case identifier. Never reused."
+    },
+    "idArray": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/stableId" },
+      "uniqueItems": true
+    },
+    "stringArray": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "maybeString": {
+      "type": ["string", "null"],
+      "description": "Text, null (unknown) or \"TBD\" (explicitly undecided)."
+    },
+    "isoDate": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "dateOrUnknown": {
+      "oneOf": [{ "$ref": "#/$defs/isoDate" }, { "const": "TBD" }, { "type": "null" }],
+      "description": "ISO calendar date, \"TBD\" (undecided) or null (unknown)."
+    },
+    "time": {
+      "oneOf": [
+        { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" },
+        { "type": "null" }
+      ]
+    },
+    "datePrecision": { "enum": ["exact", "month", "year", "relative", "unknown"] },
+    "canonStatus": { "enum": ["APPROVED", "PROPOSED", "TBD", "REJECTED", "RETCONNED"] },
+    "productionStage": {
+      "enum": [
+        "concept", "pitch", "development", "visual-development", "pilot-writing",
+        "storyboarding", "voice-casting", "animatic", "animation-testing",
+        "pilot-production", "pilot-review", "greenlit", "season-production",
+        "post-production", "marketing", "released", "renewed", "hiatus",
+        "cancelled", "completed"
+      ]
+    },
+    "assertionType": {
+      "enum": ["objective-event", "character-opinion", "rumor", "fictional-journalism", "corporate-decision"],
+      "description": "What kind of claim this is. Opinions, rumors and journalism never establish objective fact."
+    },
+    "sourceRef": {
+      "type": "object",
+      "required": ["ref"],
+      "additionalProperties": false,
+      "properties": {
+        "ref": { "$ref": "#/$defs/stableId", "description": "ID of an episode, animated-episode or source record." },
+        "locator": { "$ref": "#/$defs/maybeString", "description": "Scene, paragraph or section inside the source." }
+      }
+    },
+    "sourceRefs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/sourceRef" }
+    },
+    "stateSpan": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "$ref": "#/$defs/dateOrUnknown" },
+        "to": { "$ref": "#/$defs/dateOrUnknown", "description": "null = open-ended or unknown end." }
+      }
+    },
+    "recordBase": {
+      "type": "object",
+      "required": ["id", "canonStatus", "sources"],
+      "properties": {
+        "id": { "$ref": "#/$defs/stableId" },
+        "canonStatus": { "$ref": "#/$defs/canonStatus" },
+        "sources": { "$ref": "#/$defs/sourceRefs" },
+        "retconIds": { "$ref": "#/$defs/idArray" },
+        "notes": { "$ref": "#/$defs/stringArray" }
+      }
+    }
+  }
+}

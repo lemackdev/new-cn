@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/animated-character.schema.json",
+  "title": "Animated character (inner universe)",
+  "description": "ID must equal <animatedSeriesId>-<slug>, so identical names in different series never collide. Species is free text (animals, monsters, supernatural beings, ...).",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/recordBase" }],
+  "required": ["animatedSeriesId", "slug", "fullName"],
+  "properties": {
+    "animatedSeriesId": { "$ref": "common.schema.json#/$defs/stableId" },
+    "slug": { "$ref": "common.schema.json#/$defs/stableId" },
+    "fullName": { "type": "string", "minLength": 1 },
+    "species": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "age": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "narrativeRole": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "canSpeak": { "type": ["boolean", "null"], "description": "null = undecided." },
+    "personality": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "motivations": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "weaknesses": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "fears": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "interests": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "familyRelationshipIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "relationshipIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "physicalAppearance": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "silhouette": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "bodyProportions": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "facialConstruction": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "clothing": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "accessories": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "colorPalette": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "hex": { "type": ["string", "null"], "pattern": "^#[0-9a-fA-F]{6}$" },
+          "usage": { "$ref": "common.schema.json#/$defs/maybeString" }
+        }
+      }
+    },
+    "bodyLanguage": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "signatureExpressions": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "voiceActorIds": { "$ref": "common.schema.json#/$defs/idArray", "description": "Human character IDs." },
+    "approvedModelSheetIds": { "$ref": "common.schema.json#/$defs/idArray", "description": "visual-asset IDs with approvalStatus approved." },
+    "firstAppearance": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["animatedEpisodeId"],
+          "additionalProperties": false,
+          "properties": { "animatedEpisodeId": { "$ref": "common.schema.json#/$defs/stableId" } }
+        }
+      ]
+    }
+  },
+  "unevaluatedProperties": false
+}

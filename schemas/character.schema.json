@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/character.schema.json",
+  "title": "Human character (outer universe)",
+  "description": "A fictional human in the entertainment-industry layer. Never an animated character. Unknown fields stay null/absent/\"TBD\". History is appended, never overwritten.",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/recordBase" }],
+  "required": ["fullName"],
+  "properties": {
+    "fullName": { "type": "string", "minLength": 1 },
+    "nicknames": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "birth": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "date": { "$ref": "common.schema.json#/$defs/dateOrUnknown" },
+        "age": { "type": ["integer", "null"], "minimum": 0 },
+        "ageAsOf": { "$ref": "common.schema.json#/$defs/dateOrUnknown" }
+      }
+    },
+    "nationality": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "placeOfOrigin": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "residenceHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "allOf": [{ "$ref": "common.schema.json#/$defs/stateSpan" }],
+        "properties": {
+          "text": { "type": "string" },
+          "locationId": { "oneOf": [{ "$ref": "common.schema.json#/$defs/stableId" }, { "type": "null" }] },
+          "sources": { "$ref": "common.schema.json#/$defs/sourceRefs" }
+        },
+        "unevaluatedProperties": false
+      }
+    },
+    "occupation": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "professionalHistory": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "employmentHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["organizationId", "role"],
+        "allOf": [{ "$ref": "common.schema.json#/$defs/stateSpan" }],
+        "properties": {
+          "organizationId": { "$ref": "common.schema.json#/$defs/stableId" },
+          "role": { "type": "string" },
+          "sources": { "$ref": "common.schema.json#/$defs/sourceRefs" }
+        },
+        "unevaluatedProperties": false
+      }
+    },
+    "personality": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "motivations": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "weaknesses": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "interests": { "$ref": "common.schema.json#/$defs/stringArray" },
+    "familyRelationshipIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "professionalRelationshipIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "physicalAppearance": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "visualAssetIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "firstAppearance": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["episodeId"],
+          "additionalProperties": false,
+          "properties": { "episodeId": { "$ref": "common.schema.json#/$defs/stableId" } }
+        }
+      ]
+    }
+  },
+  "unevaluatedProperties": false
+}

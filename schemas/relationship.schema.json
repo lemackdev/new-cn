@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/relationship.schema.json",
+  "title": "Relationship",
+  "description": "Relationship between 2+ entities of the same layer. States are appended to keep history; animated relationships stay inside one series.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "participantIds",
+    "category",
+    "states"
+  ],
+  "properties": {
+    "participantIds": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "common.schema.json#/$defs/stableId"
+      },
+      "uniqueItems": true
+    },
+    "animatedSeriesId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "category": {
+      "enum": [
+        "family",
+        "professional",
+        "romantic",
+        "friendship",
+        "rivalry",
+        "mentorship",
+        "ownership",
+        "other"
+      ]
+    },
+    "subtype": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "label": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "states": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "description"
+        ],
+        "allOf": [
+          {
+            "$ref": "common.schema.json#/$defs/stateSpan"
+          }
+        ],
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "sources": {
+            "$ref": "common.schema.json#/$defs/sourceRefs"
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  },
+  "unevaluatedProperties": false
+}

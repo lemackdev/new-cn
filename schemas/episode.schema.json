@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/episode.schema.json",
+  "title": "Main narrative episode (outer universe)",
+  "description": "Imported finalized episode. ID is episode-NNN (at least 3 digits, unlimited growth) and survives rewrites. Importing and canonizing are separate: the entity reference arrays stay empty until canonization.",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/recordBase" }],
+  "required": ["episodeNumber", "title", "language", "fictionalDate", "weekday", "startTime", "locationText", "content", "source", "canonization"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^episode-[0-9]{3,}$" },
+    "episodeNumber": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "language": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" },
+    "fictionalDate": { "$ref": "common.schema.json#/$defs/dateOrUnknown" },
+    "weekday": { "type": ["string", "null"], "description": "Weekday as written in the source (pt-BR), checked against fictionalDate." },
+    "startTime": { "$ref": "common.schema.json#/$defs/time" },
+    "dateLineText": { "type": ["string", "null"], "description": "Original date/time paragraph." },
+    "locationText": { "$ref": "common.schema.json#/$defs/maybeString", "description": "Primary location as written in the source." },
+    "locationIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "characterIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "organizationIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "animatedSeriesIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "timelineEventIds": { "$ref": "common.schema.json#/$defs/idArray" },
+    "nonLinear": { "type": "boolean", "description": "True when the episode is deliberately out of chronological order (flashback)." },
+    "content": {
+      "type": "object",
+      "required": ["format", "path", "sha256", "wordCount"],
+      "additionalProperties": false,
+      "properties": {
+        "format": { "const": "markdown" },
+        "path": { "type": "string", "pattern": "^data/episodes/content/episode-[0-9]{3,}\\.md$" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "wordCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["type", "documentId", "revisionId", "contentHash", "importedAt"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "google-docs" },
+        "documentId": { "type": "string", "minLength": 1 },
+        "revisionId": { "type": ["string", "null"] },
+        "contentHash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "importedAt": { "type": "string", "format": "date-time" }
+      }
+    },
+    "revisions": {
+      "type": "array",
+      "description": "Previous versions of a rewritten episode (newest last).",
+      "items": {
+        "type": "object",
+        "required": ["contentHash", "importedAt", "supersededAt"],
+        "additionalProperties": false,
+        "properties": {
+          "contentHash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "revisionId": { "type": ["string", "null"] },
+          "importedAt": { "type": "string", "format": "date-time" },
+          "supersededAt": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "canonization": {
+      "type": "object",
+      "required": ["status", "lastCanonizedHash"],
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["not-started", "in-progress", "complete", "needs-review"] },
+        "lastCanonizedHash": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" }
+      }
+    }
+  },
+  "unevaluatedProperties": false
+}

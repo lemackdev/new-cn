@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/timeline-event.schema.json",
+  "title": "Timeline event",
+  "description": "layer=outer for industry events, layer=inner for in-show events (animatedSeriesId required). assertionType separates objective events from opinions, rumors, journalism and confirmed corporate decisions. after/before express ordering that validation checks against dates.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "title",
+    "layer",
+    "fictionalDate",
+    "datePrecision",
+    "assertionType"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "layer": {
+      "enum": [
+        "outer",
+        "inner"
+      ]
+    },
+    "animatedSeriesId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fictionalDate": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "datePrecision": {
+      "$ref": "common.schema.json#/$defs/datePrecision"
+    },
+    "startTime": {
+      "$ref": "common.schema.json#/$defs/time"
+    },
+    "assertionType": {
+      "$ref": "common.schema.json#/$defs/assertionType"
+    },
+    "description": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "subjectIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "episodeIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "after": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "before": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    }
+  },
+  "unevaluatedProperties": false
+}

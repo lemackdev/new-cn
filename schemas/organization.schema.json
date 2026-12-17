@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fora-do-quadro.local/schemas/organization.schema.json",
+  "title": "Organization (outer universe)",
+  "description": "Companies, networks, agencies. A real company may appear as a fictionalized version; fictional decisions are never real-world facts.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/recordBase"
+    }
+  ],
+  "required": [
+    "name"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "$ref": "common.schema.json#/$defs/stringArray"
+    },
+    "organizationType": {
+      "enum": [
+        "network",
+        "studio",
+        "production-company",
+        "publisher",
+        "agency",
+        "union",
+        "award-body",
+        "other"
+      ]
+    },
+    "fictionalizedRealWorldEntity": {
+      "type": "boolean"
+    },
+    "parentOrganizationId": {
+      "oneOf": [
+        {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "description": {
+      "$ref": "common.schema.json#/$defs/maybeString"
+    },
+    "foundedDate": {
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
+    },
+    "locationIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "description"
+        ],
+        "allOf": [
+          {
+            "$ref": "common.schema.json#/$defs/stateSpan"
+          }
+        ],
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "sources": {
+            "$ref": "common.schema.json#/$defs/sourceRefs"
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    },
+    "visualAssetIds": {
+      "$ref": "common.schema.json#/$defs/idArray"
+    }
+  },
+  "unevaluatedProperties": false
+}

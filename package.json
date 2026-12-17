@@ -1,0 +1,30 @@
+{
+  "name": "fora-do-quadro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Canon repository for the Fora do Quadro fictional universe.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "canon:validate": "tsx scripts/canon-validate.ts",
+    "canon:prepare": "tsx scripts/canon-prepare.ts",
+    "episodes:import": "node --env-file-if-exists=.env --import tsx scripts/episodes-import.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate": "npm run canon:prepare && npm run canon:validate && npm run typecheck && npm run test",
+    "validate:quiet": "node scripts/validate-quiet.mjs"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "google-auth-library": "^9.15.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
