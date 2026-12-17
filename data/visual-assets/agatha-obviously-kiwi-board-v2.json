@@ -1,0 +1,33 @@
+{
+  "id": "agatha-obviously-kiwi-board-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-kiwi"
+  ],
+  "assetType": "storyboard",
+  "path": "assets/animated-series/agatha-obviously/storyboards/kiwi-board-v2.png",
+  "sha256": "0a8ac5689b498d9ca6feb63efaf04924ae707199078d17cfa303237cf532807e",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-kiwi-board-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Kiwi and the Remote",
+    "description": "Four-panel color revision using the living room and TV remote studies. Kiwi reaches for the power button and watches the screen light up.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "boards",
+    "status": "Under Review",
+    "tags": [
+      "storyboard",
+      "kiwi"
+    ]
+  }
+}

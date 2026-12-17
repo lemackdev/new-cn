@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-kiwi-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-kiwi"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/kiwi-turnaround-v1.png",
+  "sha256": "db66288cd5188936047e2abaf44c21454da94b2ff2fd65d7373cb6900a24d514",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Kiwi Turnaround",
+    "description": "Seated front, three-quarter, profile and rear views. The unseen angles are proposals based on the lineup.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "kiwi"
+    ]
+  }
+}

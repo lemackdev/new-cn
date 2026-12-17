@@ -4,10 +4,16 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "joaquim",
   "fullName": "Joaquim",
-  "characterGroup": "Animals"
+  "characterGroup": "Animals",
+  "approvedModelSheetIds": [
+    "agatha-obviously-joaquim-v1"
+  ]
 }

@@ -129,28 +129,84 @@
       "file": "data/sources/agatha-obviously-archive-brief.json"
     },
     {
-      "id": "agatha-obviously-chico-v1",
+      "id": "agatha-obviously-visual-direction",
+      "kind": "source",
+      "name": "Character reference approval and production review policy",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/sources/agatha-obviously-visual-direction.json"
+    },
+    {
+      "id": "agatha-obviously-chico-poses-v1",
       "kind": "visual-asset",
       "name": null,
       "canonStatus": "PROPOSED",
       "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-chico-poses-v1.json"
+    },
+    {
+      "id": "agatha-obviously-chico-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-chico-v1.json"
+    },
+    {
+      "id": "agatha-obviously-dexter-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-dexter-expressions-v1.json"
     },
     {
       "id": "agatha-obviously-joaquim-v1",
       "kind": "visual-asset",
       "name": null,
-      "canonStatus": "PROPOSED",
+      "canonStatus": "APPROVED",
       "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-joaquim-v1.json"
+    },
+    {
+      "id": "agatha-obviously-kiwi-board-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-kiwi-board-v1.json"
+    },
+    {
+      "id": "agatha-obviously-kiwi-board-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-kiwi-board-v2.json"
+    },
+    {
+      "id": "agatha-obviously-kiwi-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-kiwi-turnaround-v1.json"
     },
     {
       "id": "agatha-obviously-lineup-v1",
       "kind": "visual-asset",
       "name": null,
-      "canonStatus": "PROPOSED",
+      "canonStatus": "APPROVED",
       "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-lineup-v1.json"
+    },
+    {
+      "id": "agatha-obviously-living-room-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-living-room-v1.json"
     },
     {
       "id": "agatha-obviously-logo-v1",
@@ -159,6 +215,14 @@
       "canonStatus": "PROPOSED",
       "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-logo-v1.json"
+    },
+    {
+      "id": "agatha-obviously-tv-remote-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-tv-remote-v1.json"
     }
   ]
 }

@@ -9,7 +9,7 @@ Snapshot after the latest canonized episode. Latest canonized episode: **none** 
 - Unlimited main episodes. All human characters fictional.
 
 ## Records
-The first series is **Agatha, Obviously!**. The character registry identifies Agatha, Amanda, Kiwi and Dexter for the planned pilot. See `data/sources/agatha-obviously-archive-brief.json`. The four initial illustrations are undated explorations. No pilot production event has been established.
+The first series is **Agatha, Obviously!**. The character registry identifies Agatha, Amanda, Kiwi and Dexter for the planned pilot. See `data/sources/agatha-obviously-archive-brief.json`. The lineup and the Chico and Joaquim sheets establish character appearance under `agatha-obviously-visual-direction`. The logo remains exploratory. No pilot production event has been established.
 
 ## Open
 Other series titles, outer protagonist and production schedule remain undecided.

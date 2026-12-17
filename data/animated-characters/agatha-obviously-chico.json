@@ -4,10 +4,16 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "chico",
   "fullName": "Chico",
-  "characterGroup": "Animals"
+  "characterGroup": "Animals",
+  "approvedModelSheetIds": [
+    "agatha-obviously-chico-v1"
+  ]
 }

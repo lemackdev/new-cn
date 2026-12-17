@@ -1,9 +1,12 @@
 {
   "id": "agatha-obviously-lineup-v1",
-  "canonStatus": "PROPOSED",
+  "canonStatus": "APPROVED",
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -15,7 +18,7 @@
   "assetType": "concept-art",
   "path": "assets/animated-series/agatha-obviously/concept-art/lineup-v1.png",
   "sha256": "ea6fa6ba91f142568346fe110b82ce0ebdc1874c8ad6e5f5c078dca517bb5a7a",
-  "approvalStatus": "experimental",
+  "approvalStatus": "approved",
   "version": 1,
   "createdAt": null,
   "archive": {
@@ -25,6 +28,7 @@
     "creator": null,
     "medium": "image",
     "category": "designs",
-    "status": "Exploration"
-  }
+    "status": "Approved"
+  },
+  "continuityNotes": "Initially cataloged as an exploration. The original, unchanged reference now establishes character appearance."
 }

@@ -4,6 +4,9 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -13,5 +16,8 @@
   "pilotCast": true,
   "species": "Domestic cat",
   "physicalAppearance": "Orange fur",
-  "narrativeRole": "Agatha’s pet cat"
+  "narrativeRole": "Agatha’s pet cat",
+  "approvedModelSheetIds": [
+    "agatha-obviously-lineup-v1"
+  ]
 }

@@ -4,11 +4,17 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "dexter",
   "fullName": "Dexter",
   "characterGroup": "Animals",
-  "pilotCast": true
+  "pilotCast": true,
+  "approvedModelSheetIds": [
+    "agatha-obviously-lineup-v1"
+  ]
 }

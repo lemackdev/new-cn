@@ -1,0 +1,29 @@
+{
+  "id": "agatha-obviously-living-room-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [],
+  "assetType": "background",
+  "path": "assets/animated-series/agatha-obviously/backgrounds/living-room-v1.png",
+  "sha256": "168248761da8adfad3ac2350d809e1d64389e035e8426d2fd621775d193f7d16",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Living Room Study",
+    "description": "Afternoon light across a teal sofa and a CRT television. A proposed setting for the remote control exercise.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "backgrounds",
+    "status": "Under Review",
+    "tags": [
+      "background"
+    ]
+  }
+}

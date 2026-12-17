@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-dexter-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-dexter"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/dexter-expressions-v1.png",
+  "sha256": "789fbbb8a5cd0aa04fcb1eb9cdb8ceda31849f576305647d6e43ba641965fef6",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Dexter Expressions",
+    "description": "Six head studies vary the gaze, eyelids and mouth around the original half-lidded expression.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "dexter"
+    ]
+  }
+}

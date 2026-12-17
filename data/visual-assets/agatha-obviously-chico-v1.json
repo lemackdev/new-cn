@@ -1,9 +1,12 @@
 {
   "id": "agatha-obviously-chico-v1",
-  "canonStatus": "PROPOSED",
+  "canonStatus": "APPROVED",
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -13,7 +16,7 @@
   "assetType": "concept-art",
   "path": "assets/animated-series/agatha-obviously/concept-art/chico-v1.png",
   "sha256": "c2fe61a36ce0d145c34e669f907b801743bd3de49bd5aabf160d78ca56315b2c",
-  "approvalStatus": "experimental",
+  "approvalStatus": "approved",
   "version": 1,
   "createdAt": null,
   "archive": {
@@ -23,10 +26,11 @@
     "creator": null,
     "medium": "image",
     "category": "designs",
-    "status": "Exploration",
+    "status": "Approved",
     "tags": [
       "expressions",
       "visual reference"
     ]
-  }
+  },
+  "continuityNotes": "Initially cataloged as an exploration. The original, unchanged reference now establishes character appearance."
 }

@@ -12,12 +12,12 @@ Status: all items below are explicit user decisions (APPROVED as creative decisi
 - Main protagonist. Female child character. Name: Agatha.
 - Facial appearance inspired by a private photographic reference supplied by the user. The reference and any identifying information about the real person are **not stored in this repository** and must never be published here or on the website.
 - Clothing must be designed independently of the reference.
-- Surname, age, personality, nationality, clothing, backstory, species details: **TBD**.
+- The lineup establishes appearance and clothing. Surname, exact age, personality, nationality and backstory remain open.
 
 ### Kiwi
 - Agatha's pet cat. Name: Kiwi. Species: domestic cat. Fur color: orange.
 - Whether Kiwi can speak: **TBD**.
-- Personality, breed, abilities, visual design: **TBD**.
+- The lineup establishes appearance. Personality, breed and abilities remain open.
 
 ## Not yet decided anywhere
 Other series titles, the main human protagonist and Episode 001 content.

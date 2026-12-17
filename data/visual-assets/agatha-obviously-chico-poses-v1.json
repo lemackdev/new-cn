@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-chico-poses-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-chico"
+  ],
+  "assetType": "pose",
+  "path": "assets/animated-series/agatha-obviously/poses/chico-poses-v1.png",
+  "sha256": "0ccdf9e8fbe462324a52bf7db0520374df29c8592165c8eeadc940180c2b7d4a",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Chico Pose Sheet",
+    "description": "Standing, barking and seated poses based on the supplied expressions.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "pose",
+      "chico"
+    ]
+  }
+}

@@ -22,6 +22,7 @@ export function catalog(records: CanonRecord[]) {
         name: c.fullName,
         group: c.characterGroup,
         pilot: c.pilotCast,
+        references: c.approvedModelSheetIds ?? [],
         bio: [c.narrativeRole, c.species, c.physicalAppearance, c.personality].filter(Boolean).join(' · '),
       }));
     const seasons = approved('season').filter(belongs);

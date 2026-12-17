@@ -1,0 +1,29 @@
+{
+  "id": "agatha-obviously-tv-remote-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [],
+  "assetType": "prop",
+  "path": "assets/animated-series/agatha-obviously/props/tv-remote-v1.png",
+  "sha256": "90887d70ba39526fbf12537ec30696b2ced063b7e686e6ee9d5a767864bc61e1",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "TV Remote",
+    "description": "Front, three-quarter and side views of a remote with a red power button and yellow keys.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "backgrounds",
+    "status": "Under Review",
+    "tags": [
+      "prop"
+    ]
+  }
+}

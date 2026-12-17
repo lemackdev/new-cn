@@ -296,12 +296,15 @@ function inspect(items) {
           Tags: a.tags?.join(', '),
         };
         const related = series.assets.filter((x) => x.id === a.previous || x.previous === a.id);
+        const referenceIds = new Set(people(a).flatMap((c) => c.references));
+        const references = series.assets.filter((x) => x.id !== a.id && referenceIds.has(x.id) && x.status === 'Approved');
         return `<article><div class="stage">${media(a)}</div><div class="info"><div class="line"><h2>${esc(a.title)} · v${a.version}</h2>${badge(a)}</div>
       <p>${esc(a.description)}</p><dl>${Object.entries(data)
         .filter(([, v]) => v)
         .map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`)
         .join('')}</dl>
       <a href="${a.file}" target="_blank" rel="noopener">Open original</a>
+      ${single ? references.map((x) => button('versions:' + x.id + ':' + a.id, 'Compare with ' + x.title, 'columns-2', false, 'Compare with ' + esc(x.title))).join('') : ''}
       ${single ? related.map((x) => button('versions:' + a.id + ':' + x.id, 'Compare versions', 'columns-2', false, 'Compare with v' + x.version)).join('') : ''}</div></article>`;
       })
       .join('')}</div>`;

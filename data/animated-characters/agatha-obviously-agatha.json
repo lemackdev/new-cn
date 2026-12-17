@@ -4,6 +4,9 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -16,5 +19,8 @@
   "age": "Child",
   "notes": [
     "Female child character."
+  ],
+  "approvedModelSheetIds": [
+    "agatha-obviously-lineup-v1"
   ]
 }

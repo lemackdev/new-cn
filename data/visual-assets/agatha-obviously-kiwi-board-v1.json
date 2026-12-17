@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-kiwi-board-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-kiwi"
+  ],
+  "assetType": "storyboard",
+  "path": "assets/animated-series/agatha-obviously/storyboards/kiwi-board-v1.png",
+  "sha256": "41c8924a81211c73d6d16a9fd3b068b7b49ced51273229e6f4dd91ddaa2a949c",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Kiwi and the Remote",
+    "description": "Four silent panels test the pause before Kiwi switches on the television. The room and button layout differ from the separate design studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "boards",
+    "status": "Under Review",
+    "tags": [
+      "storyboard",
+      "kiwi"
+    ]
+  }
+}

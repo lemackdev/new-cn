@@ -1,9 +1,12 @@
 {
   "id": "agatha-obviously-joaquim-v1",
-  "canonStatus": "PROPOSED",
+  "canonStatus": "APPROVED",
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -13,7 +16,7 @@
   "assetType": "concept-art",
   "path": "assets/animated-series/agatha-obviously/concept-art/joaquim-v1.png",
   "sha256": "a4111432818fe0b6b4d94f883bf692c2b64f1ea1b0878c7b9628a5ef97571672",
-  "approvalStatus": "experimental",
+  "approvalStatus": "approved",
   "version": 1,
   "createdAt": null,
   "archive": {
@@ -23,10 +26,11 @@
     "creator": null,
     "medium": "image",
     "category": "designs",
-    "status": "Exploration",
+    "status": "Approved",
     "tags": [
       "expressions",
       "visual reference"
     ]
-  }
+  },
+  "continuityNotes": "Initially cataloged as an exploration. The original, unchanged reference now establishes character appearance."
 }
