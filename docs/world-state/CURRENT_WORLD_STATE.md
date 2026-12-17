@@ -9,7 +9,7 @@ Snapshot after the latest canonized episode. Latest canonized episode: **none** 
 - Unlimited main episodes. All human characters fictional.
 
 ## Records
-No canonical records exist yet. Pending decisions (first series: Agatha, Kiwi): `docs/canon/PENDING_CANON.md`.
+The first series is **Agatha, Obviously!**. The character registry identifies Agatha, Amanda, Kiwi and Dexter for the planned pilot. See `data/sources/agatha-obviously-archive-brief.json`. The four initial illustrations are undated explorations. No pilot production event has been established.
 
 ## Open
-Series titles, protagonist, production schedule: TBD.
+Other series titles, outer protagonist and production schedule remain undecided.

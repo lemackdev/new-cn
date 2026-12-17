@@ -1,0 +1,30 @@
+{
+  "id": "agatha-obviously-logo-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-kiwi",
+    "agatha-obviously-dexter"
+  ],
+  "assetType": "logo",
+  "path": "assets/animated-series/agatha-obviously/branding/logo-v1.png",
+  "sha256": "b68f725feac06d3019a5f5b3f584dd626f5b75d45bb80012198bfea9b807acc1",
+  "approvalStatus": "experimental",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Series Logo",
+    "description": "Title lettering with Agatha, Kiwi and Dexter.",
+    "creator": null,
+    "medium": "image",
+    "category": "development",
+    "status": "Exploration"
+  }
+}

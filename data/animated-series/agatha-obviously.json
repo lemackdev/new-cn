@@ -1,0 +1,14 @@
+{
+  "id": "agatha-obviously",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "officialTitle": "Agatha, Obviously!",
+  "generation": 1,
+  "mainCharacterIds": [
+    "agatha-obviously-agatha"
+  ]
+}

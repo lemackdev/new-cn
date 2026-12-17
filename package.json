@@ -8,6 +8,8 @@
     "node": ">=22"
   },
   "scripts": {
+    "build": "tsx scripts/build-archive.ts",
+    "dev": "tsx scripts/build-archive.ts && node website/dev.js",
     "canon:validate": "tsx scripts/canon-validate.ts",
     "canon:prepare": "tsx scripts/canon-prepare.ts",
     "episodes:import": "node --env-file-if-exists=.env --import tsx scripts/episodes-import.ts",
@@ -17,14 +19,19 @@
     "validate:quiet": "node scripts/validate-quiet.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@vercel/functions": "^4.0.3",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
-    "google-auth-library": "^9.15.1"
+    "google-auth-library": "^9.15.1",
+    "lucide-static": "^1.94.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
+    "vite": "^5.4.21",
     "vitest": "^2.1.8"
   }
 }

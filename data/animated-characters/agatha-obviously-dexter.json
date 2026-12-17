@@ -1,0 +1,14 @@
+{
+  "id": "agatha-obviously-dexter",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "slug": "dexter",
+  "fullName": "Dexter",
+  "characterGroup": "Animals",
+  "pilotCast": true
+}

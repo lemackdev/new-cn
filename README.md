@@ -2,7 +2,7 @@
 
 An independent, long-running fictional universe about the entertainment industry and the creative recovery of a fictionalized Cartoon Network. The story begins in 2027. All human characters are fictional; real companies and brands appear only as fictionalized elements, and fictional decisions are never real-world information.
 
-This repository is the **canon database and tooling**: structured JSON records, schemas, validation, a Google Docs episode importer, and the groundwork for a wiki-style website. Narrative is written elsewhere (Google Docs); this repo extracts, validates and organizes it.
+This repository contains the canon database, validation tools, Google Docs episode importer and [Production Archive](website/README.md). Narrative is written elsewhere in Google Docs.
 
 ## Quick start
 

@@ -7,6 +7,12 @@
   "allOf": [{ "$ref": "common.schema.json#/$defs/recordBase" }],
   "required": ["animatedSeriesId", "slug", "fullName"],
   "properties": {
+    "characterGroup": {
+      "type": "string"
+    },
+    "pilotCast": {
+      "type": "boolean"
+    },
     "animatedSeriesId": { "$ref": "common.schema.json#/$defs/stableId" },
     "slug": { "$ref": "common.schema.json#/$defs/stableId" },
     "fullName": { "type": "string", "minLength": 1 },

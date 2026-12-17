@@ -1,0 +1,17 @@
+{
+  "id": "agatha-obviously-kiwi",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "slug": "kiwi",
+  "fullName": "Kiwi",
+  "characterGroup": "Animals",
+  "pilotCast": true,
+  "species": "Domestic cat",
+  "physicalAppearance": "Orange fur",
+  "narrativeRole": "Agatha’s pet cat"
+}

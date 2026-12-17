@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Production Archive | Fora do Quadro</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#archive"><b>FQ</b>Fora do Quadro</a>
+        <nav>
+          <a href="#archive">Production Archive</a><a href="#characters">Characters</a
+          ><a href="#timeline">Timeline</a>
+        </nav>
+        <label class="search"
+          ><span id="magnifier"></span
+          ><input id="query" type="search" placeholder="Search archive" aria-label="Search archive" /><kbd
+            >/</kbd
+          ></label
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <h1>Production Archive</h1>
+        <label class="series"
+          ><span id="frames"></span
+          ><select id="series" aria-label="Animated series"></select
+          ><span id="caret"></span
+        ></label>
+      </div>
+      <div class="workspace">
+        <aside></aside>
+        <section>
+          <div id="tools"></div>
+          <div id="filters"></div>
+          <div id="content" aria-live="polite">Loading archive…</div>
+        </section>
+      </div>
+    </main>
+    <dialog aria-label="Archive viewer"></dialog>
+  </body>
+</html>

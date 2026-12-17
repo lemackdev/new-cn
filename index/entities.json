@@ -1,3 +1,164 @@
 {
-  "entities": []
+  "entities": [
+    {
+      "id": "agatha-obviously-agatha",
+      "kind": "animated-character",
+      "name": "Agatha",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-agatha.json"
+    },
+    {
+      "id": "agatha-obviously-amanda",
+      "kind": "animated-character",
+      "name": "Amanda",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-amanda.json"
+    },
+    {
+      "id": "agatha-obviously-arthur-miller",
+      "kind": "animated-character",
+      "name": "Arthur Miller",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-arthur-miller.json"
+    },
+    {
+      "id": "agatha-obviously-benito",
+      "kind": "animated-character",
+      "name": "Benito",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-benito.json"
+    },
+    {
+      "id": "agatha-obviously-chico",
+      "kind": "animated-character",
+      "name": "Chico",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-chico.json"
+    },
+    {
+      "id": "agatha-obviously-dexter",
+      "kind": "animated-character",
+      "name": "Dexter",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-dexter.json"
+    },
+    {
+      "id": "agatha-obviously-dolores",
+      "kind": "animated-character",
+      "name": "Dolores",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-dolores.json"
+    },
+    {
+      "id": "agatha-obviously-eleanor-parker",
+      "kind": "animated-character",
+      "name": "Eleanor Parker",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-eleanor-parker.json"
+    },
+    {
+      "id": "agatha-obviously-joaquim",
+      "kind": "animated-character",
+      "name": "Joaquim",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-joaquim.json"
+    },
+    {
+      "id": "agatha-obviously-kiwi",
+      "kind": "animated-character",
+      "name": "Kiwi",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-kiwi.json"
+    },
+    {
+      "id": "agatha-obviously-maya",
+      "kind": "animated-character",
+      "name": "Maya",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-maya.json"
+    },
+    {
+      "id": "agatha-obviously-oliver",
+      "kind": "animated-character",
+      "name": "Oliver",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-oliver.json"
+    },
+    {
+      "id": "agatha-obviously-theo",
+      "kind": "animated-character",
+      "name": "Theo",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-theo.json"
+    },
+    {
+      "id": "agatha-obviously-valerie",
+      "kind": "animated-character",
+      "name": "Valerie",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/animated-characters/agatha-obviously-valerie.json"
+    },
+    {
+      "id": "agatha-obviously",
+      "kind": "animated-series",
+      "name": "Agatha, Obviously!",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/animated-series/agatha-obviously.json"
+    },
+    {
+      "id": "agatha-obviously-archive-brief",
+      "kind": "source",
+      "name": "Agatha, Obviously! production archive brief",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/sources/agatha-obviously-archive-brief.json"
+    },
+    {
+      "id": "agatha-obviously-chico-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-chico-v1.json"
+    },
+    {
+      "id": "agatha-obviously-joaquim-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-joaquim-v1.json"
+    },
+    {
+      "id": "agatha-obviously-lineup-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-lineup-v1.json"
+    },
+    {
+      "id": "agatha-obviously-logo-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-logo-v1.json"
+    }
+  ]
 }

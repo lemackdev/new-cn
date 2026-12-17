@@ -247,6 +247,26 @@ export function validateRepo(opts: ValidateOptions = {}): ValidateResult {
   for (const r of records.filter((x) => x.kind === 'visual-asset' && schemaOk(x))) {
     const d = r.data;
     const p = d.path as string;
+    if (!d.archive && !isRealDate(d.createdAt)) err('asset-date', 'Visual assets outside the archive require a date', r.file);
+    if (d.archive) {
+      if (d.version > 1 && !d.supersedes) err('archive-history', 'Link the previous version with supersedes', r.file);
+      if (!d.animatedSeriesId || !d.sha256) err('archive-metadata', 'Archive files require a series and SHA-256', r.file);
+      if (isRealDate(d.createdAt) && d.createdAt < '2027-01-01') err('archive-date', 'Production predates the outer universe', r.file);
+      const statuses: Record<string, string[]> = {
+        approved: ['Approved'], experimental: ['Exploration'], draft: ['Work in Progress', 'Under Review'],
+        rejected: ['Rejected'], retired: ['Archived'],
+      };
+      if (!statuses[d.approvalStatus]?.includes(d.archive.status) ||
+          (d.archive.status === 'Approved' && d.canonStatus !== 'APPROVED')) {
+        err('archive-status', 'Archive status conflicts with approval', r.file);
+      }
+      if (/reference-photos/i.test(p)) err('asset-private', 'Reference photos cannot be archived', r.file);
+      const previous = byId.get(d.supersedes)?.data;
+      if (previous && (previous.animatedSeriesId !== d.animatedSeriesId ||
+          (isRealDate(d.createdAt) && isRealDate(previous.createdAt) && previous.createdAt > d.createdAt))) {
+        err('archive-history', 'Invalid series or creation order for revision', r.file);
+      }
+    }
     if (/private/i.test(p) || p.includes('..')) err('asset-private', 'Asset path must not be private or traverse directories', r.file);
     const full = path.join(root, p);
     if (!existsSync(full)) err('asset-missing', `Asset file ${p} not found`, r.file);

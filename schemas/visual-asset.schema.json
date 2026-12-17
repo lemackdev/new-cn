@@ -18,6 +18,91 @@
     "entityRefs"
   ],
   "properties": {
+    "archive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "publicDisplayApproved",
+        "title",
+        "description",
+        "category",
+        "status",
+        "creator",
+        "medium"
+      ],
+      "properties": {
+        "publicDisplayApproved": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "creator": {
+          "$ref": "common.schema.json#/$defs/maybeString"
+        },
+        "category": {
+          "enum": [
+            "development",
+            "designs",
+            "models",
+            "backgrounds",
+            "boards",
+            "voices",
+            "unused"
+          ]
+        },
+        "status": {
+          "enum": [
+            "Exploration",
+            "Work in Progress",
+            "Under Review",
+            "Approved",
+            "Rejected",
+            "Archived"
+          ]
+        },
+        "medium": {
+          "enum": [
+            "image",
+            "audio",
+            "video",
+            "document"
+          ]
+        },
+        "tags": {
+          "$ref": "common.schema.json#/$defs/stringArray"
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dialogue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timing": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voiceDescription": {
+          "type": "string",
+          "minLength": 1
+        },
+        "panel": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
     "entityRefs": {
       "$ref": "common.schema.json#/$defs/idArray"
     },
@@ -76,7 +161,7 @@
       "minimum": 1
     },
     "createdAt": {
-      "$ref": "common.schema.json#/$defs/isoDate"
+      "$ref": "common.schema.json#/$defs/dateOrUnknown"
     },
     "supersedes": {
       "oneOf": [

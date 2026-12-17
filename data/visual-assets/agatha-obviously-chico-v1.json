@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-chico-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-chico"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/chico-v1.png",
+  "sha256": "c2fe61a36ce0d145c34e669f907b801743bd3de49bd5aabf160d78ca56315b2c",
+  "approvalStatus": "experimental",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Chico Character Design",
+    "description": "Full-body design and three facial expressions for Chico.",
+    "creator": null,
+    "medium": "image",
+    "category": "designs",
+    "status": "Exploration",
+    "tags": [
+      "expressions",
+      "visual reference"
+    ]
+  }
+}

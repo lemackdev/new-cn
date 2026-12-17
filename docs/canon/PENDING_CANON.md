@@ -1,12 +1,12 @@
 # Pending Canon
 
-Approved creative decisions that cannot yet become records because the animated series that owns them has no established identity. **No fake series record is created to satisfy references.** When the series is established (title or id decided by ChatGPT/user), move these into `data/` following `docs/workflows/CANONIZATION.md`, with a `data/sources/` record for the decision.
+The first series and its character registry now have records under `data/`. The source is `agatha-obviously-archive-brief`. The notes below preserve the original decisions and open questions.
 
 Status: all items below are explicit user decisions (APPROVED as creative decisions), pending introduction into the published narrative.
 
 ## First animated series
 
-Series title, genre, format, premise, id: **TBD** (not invented).
+**Agatha, Obviously!** (`agatha-obviously`). Genre, format and premise remain undecided.
 
 ### Agatha
 - Main protagonist. Female child character. Name: Agatha.
@@ -20,4 +20,4 @@ Series title, genre, format, premise, id: **TBD** (not invented).
 - Personality, breed, abilities, visual design: **TBD**.
 
 ## Not yet decided anywhere
-Titles of all series; second-generation series (three more, after the first generation is established); the main human protagonist; Episode 001 content.
+Other series titles, the main human protagonist and Episode 001 content.

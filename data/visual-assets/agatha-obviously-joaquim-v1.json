@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-joaquim-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-joaquim"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/joaquim-v1.png",
+  "sha256": "a4111432818fe0b6b4d94f883bf692c2b64f1ea1b0878c7b9628a5ef97571672",
+  "approvalStatus": "experimental",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Joaquim Character Design",
+    "description": "Full-body design and three facial expressions for Joaquim.",
+    "creator": null,
+    "medium": "image",
+    "category": "designs",
+    "status": "Exploration",
+    "tags": [
+      "expressions",
+      "visual reference"
+    ]
+  }
+}

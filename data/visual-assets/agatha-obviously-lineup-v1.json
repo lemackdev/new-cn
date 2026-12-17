@@ -1,0 +1,30 @@
+{
+  "id": "agatha-obviously-lineup-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-kiwi",
+    "agatha-obviously-dexter"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/lineup-v1.png",
+  "sha256": "ea6fa6ba91f142568346fe110b82ce0ebdc1874c8ad6e5f5c078dca517bb5a7a",
+  "approvalStatus": "experimental",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Character Lineup",
+    "description": "Agatha, Kiwi and Dexter in a shared visual reference.",
+    "creator": null,
+    "medium": "image",
+    "category": "designs",
+    "status": "Exploration"
+  }
+}

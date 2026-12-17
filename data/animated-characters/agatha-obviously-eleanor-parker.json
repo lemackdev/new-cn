@@ -1,0 +1,14 @@
+{
+  "id": "agatha-obviously-eleanor-parker",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "slug": "eleanor-parker",
+  "fullName": "Eleanor Parker",
+  "characterGroup": "Humans",
+  "species": "Human"
+}

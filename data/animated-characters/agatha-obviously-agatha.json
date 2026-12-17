@@ -1,0 +1,20 @@
+{
+  "id": "agatha-obviously-agatha",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "slug": "agatha",
+  "fullName": "Agatha",
+  "characterGroup": "Humans",
+  "pilotCast": true,
+  "species": "Human",
+  "narrativeRole": "Main protagonist",
+  "age": "Child",
+  "notes": [
+    "Female child character."
+  ]
+}

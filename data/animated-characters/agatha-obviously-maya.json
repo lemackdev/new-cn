@@ -1,0 +1,14 @@
+{
+  "id": "agatha-obviously-maya",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "slug": "maya",
+  "fullName": "Maya",
+  "characterGroup": "Humans",
+  "species": "Human"
+}

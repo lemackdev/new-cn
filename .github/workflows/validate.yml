@@ -9,6 +9,9 @@ on:
       - 'index/**'
       - 'assets/**'
       - 'scripts/**'
+      - 'website/**'
+      - 'middleware.js'
+      - 'vercel.json'
       - 'tests/**'
       - 'package.json'
       - 'package-lock.json'
@@ -21,6 +24,9 @@ on:
       - 'index/**'
       - 'assets/**'
       - 'scripts/**'
+      - 'website/**'
+      - 'middleware.js'
+      - 'vercel.json'
       - 'tests/**'
       - 'package.json'
       - 'package-lock.json'
@@ -44,3 +50,4 @@ jobs:
         run: npm run canon:validate
       - run: npm run typecheck
       - run: npm test
+      - run: npm run build

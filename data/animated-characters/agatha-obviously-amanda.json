@@ -1,0 +1,15 @@
+{
+  "id": "agatha-obviously-amanda",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-archive-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "slug": "amanda",
+  "fullName": "Amanda",
+  "characterGroup": "Humans",
+  "pilotCast": true,
+  "species": "Human"
+}
