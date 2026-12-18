@@ -1,0 +1,38 @@
+{
+  "id": "agatha-obviously-animals-lineup-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-kiwi",
+    "agatha-obviously-dexter",
+    "agatha-obviously-joaquim",
+    "agatha-obviously-chico",
+    "agatha-obviously-benito",
+    "agatha-obviously-dolores"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/animals-lineup-v1.png",
+  "sha256": "d7d600fd15b38fb11447c594734bded2e521d7e80ed9115c527a7d1bb7f221c6",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Animals Lineup",
+    "description": "Kiwi, Dexter, Joaquim, Chico, Benito and Dolores in a shared scale study.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "lineup",
+      "height comparison"
+    ]
+  }
+}

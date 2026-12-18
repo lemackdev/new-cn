@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-benito-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-benito"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/benito-turnaround-v1.png",
+  "sha256": "1d192dd5fa7e1d66052795d9b0d27462522b8a51e88201cd42d2e53bba64f44e",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Benito Turnaround and Silhouettes",
+    "description": "Front, side, back and three-quarter views alongside silhouette and proportion studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "benito",
+      "silhouette",
+      "proportions",
+      "rotation"
+    ]
+  }
+}

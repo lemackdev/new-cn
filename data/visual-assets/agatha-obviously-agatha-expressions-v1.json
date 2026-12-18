@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-agatha-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/agatha-expressions-v1.png",
+  "sha256": "efc13dcb5ebbb2396bcc3ceed03a9e73e4258d9ae2ae78e64a31d90a2f9bc2ff",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Expressions",
+    "description": "Six facial studies at the lineup angle. A smirk, skepticism, indifference, irritation, surprise and a closed-eye smile.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "agatha"
+    ]
+  }
+}

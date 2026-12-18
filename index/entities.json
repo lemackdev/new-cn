@@ -121,6 +121,62 @@
       "file": "data/animated-series/agatha-obviously.json"
     },
     {
+      "id": "agatha-obviously-agatha-maya",
+      "kind": "relationship",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/relationships/agatha-obviously-agatha-maya.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-valerie",
+      "kind": "relationship",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/relationships/agatha-obviously-agatha-valerie.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-agatha",
+      "kind": "relationship",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/relationships/agatha-obviously-amanda-agatha.json"
+    },
+    {
+      "id": "agatha-obviously-arthur-miller-benito",
+      "kind": "relationship",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/relationships/agatha-obviously-arthur-miller-benito.json"
+    },
+    {
+      "id": "agatha-obviously-dexter-benito",
+      "kind": "relationship",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/relationships/agatha-obviously-dexter-benito.json"
+    },
+    {
+      "id": "agatha-obviously-hair-update",
+      "kind": "retcon",
+      "name": null,
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/retcons/agatha-obviously-hair-update.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-brief",
+      "kind": "source",
+      "name": "Amanda character and modular prosthesis brief",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/sources/agatha-obviously-amanda-brief.json"
+    },
+    {
       "id": "agatha-obviously-archive-brief",
       "kind": "source",
       "name": "Agatha, Obviously! production archive brief",
@@ -129,12 +185,340 @@
       "file": "data/sources/agatha-obviously-archive-brief.json"
     },
     {
+      "id": "agatha-obviously-expression-brief",
+      "kind": "source",
+      "name": "Agatha, Obviously! cast expression studies",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/sources/agatha-obviously-expression-brief.json"
+    },
+    {
+      "id": "agatha-obviously-hairstyles",
+      "kind": "source",
+      "name": "Agatha and Amanda hairstyle selection",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/sources/agatha-obviously-hairstyles.json"
+    },
+    {
+      "id": "agatha-obviously-recurring-cast-brief",
+      "kind": "source",
+      "name": "Agatha, Obviously! recurring character brief",
+      "canonStatus": "APPROVED",
+      "animatedSeriesId": null,
+      "file": "data/sources/agatha-obviously-recurring-cast-brief.json"
+    },
+    {
       "id": "agatha-obviously-visual-direction",
       "kind": "source",
       "name": "Character reference approval and production review policy",
       "canonStatus": "APPROVED",
       "animatedSeriesId": null,
       "file": "data/sources/agatha-obviously-visual-direction.json"
+    },
+    {
+      "id": "agatha-obviously-adults-lineup-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-adults-lineup-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-curls-poses-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-curls-poses-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-curls-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-curls-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-curls-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-curls-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-expressions-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-expressions-v2.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-expressions-v3",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-expressions-v3.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-expressions-v4",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-expressions-v4.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-ponytail-poses-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-ponytail-poses-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-ponytail-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-ponytail-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-ponytail-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-ponytail-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-poses-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-poses-v1.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-poses-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-poses-v2.json"
+    },
+    {
+      "id": "agatha-obviously-agatha-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-agatha-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-activation-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-activation-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-boost-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-boost-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-expressions-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-expressions-v2.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-magnet-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-magnet-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-outfits-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-outfits-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-palette-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-palette-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-prosthesis-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-prosthesis-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-scale-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-scale-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-scale-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-scale-v2.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-turnaround-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-turnaround-v2.json"
+    },
+    {
+      "id": "agatha-obviously-amanda-utility-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-amanda-utility-v1.json"
+    },
+    {
+      "id": "agatha-obviously-animals-lineup-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-animals-lineup-v1.json"
+    },
+    {
+      "id": "agatha-obviously-arthur-miller-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-arthur-miller-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-arthur-miller-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-arthur-miller-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-arthur-miller-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-arthur-miller-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-arthur-miller-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-arthur-miller-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-benito-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-benito-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-benito-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-benito-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-benito-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-benito-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-benito-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-benito-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-chico-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-chico-expressions-v1.json"
     },
     {
       "id": "agatha-obviously-chico-poses-v1",
@@ -153,12 +537,116 @@
       "file": "data/visual-assets/agatha-obviously-chico-v1.json"
     },
     {
+      "id": "agatha-obviously-children-lineup-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-children-lineup-v1.json"
+    },
+    {
+      "id": "agatha-obviously-children-lineup-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-children-lineup-v2.json"
+    },
+    {
       "id": "agatha-obviously-dexter-expressions-v1",
       "kind": "visual-asset",
       "name": null,
       "canonStatus": "PROPOSED",
       "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-dexter-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-dexter-expressions-v2",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-dexter-expressions-v2.json"
+    },
+    {
+      "id": "agatha-obviously-dolores-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-dolores-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-dolores-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-dolores-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-dolores-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-dolores-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-dolores-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-dolores-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-eleanor-parker-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-eleanor-parker-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-eleanor-parker-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-eleanor-parker-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-eleanor-parker-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-eleanor-parker-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-eleanor-parker-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-eleanor-parker-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-full-lineup-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-full-lineup-v1.json"
+    },
+    {
+      "id": "agatha-obviously-joaquim-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-joaquim-expressions-v1.json"
     },
     {
       "id": "agatha-obviously-joaquim-v1",
@@ -183,6 +671,14 @@
       "canonStatus": "PROPOSED",
       "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-kiwi-board-v2.json"
+    },
+    {
+      "id": "agatha-obviously-kiwi-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-kiwi-expressions-v1.json"
     },
     {
       "id": "agatha-obviously-kiwi-turnaround-v1",
@@ -217,12 +713,140 @@
       "file": "data/visual-assets/agatha-obviously-logo-v1.json"
     },
     {
+      "id": "agatha-obviously-maya-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-maya-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-maya-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-maya-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-maya-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-maya-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-maya-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-maya-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-oliver-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-oliver-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-oliver-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-oliver-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-oliver-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-oliver-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-oliver-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-oliver-turnaround-v1.json"
+    },
+    {
+      "id": "agatha-obviously-theo-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-theo-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-theo-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-theo-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-theo-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-theo-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-theo-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-theo-turnaround-v1.json"
+    },
+    {
       "id": "agatha-obviously-tv-remote-v1",
       "kind": "visual-asset",
       "name": null,
       "canonStatus": "PROPOSED",
       "animatedSeriesId": "agatha-obviously",
       "file": "data/visual-assets/agatha-obviously-tv-remote-v1.json"
+    },
+    {
+      "id": "agatha-obviously-valerie-acting-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-valerie-acting-v1.json"
+    },
+    {
+      "id": "agatha-obviously-valerie-design-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-valerie-design-v1.json"
+    },
+    {
+      "id": "agatha-obviously-valerie-expressions-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-valerie-expressions-v1.json"
+    },
+    {
+      "id": "agatha-obviously-valerie-turnaround-v1",
+      "kind": "visual-asset",
+      "name": null,
+      "canonStatus": "PROPOSED",
+      "animatedSeriesId": "agatha-obviously",
+      "file": "data/visual-assets/agatha-obviously-valerie-turnaround-v1.json"
     }
   ]
 }

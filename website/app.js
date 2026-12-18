@@ -296,6 +296,8 @@ function inspect(items) {
           Tags: a.tags?.join(', '),
         };
         const related = series.assets.filter((x) => x.id === a.previous || x.previous === a.id);
+        const hairIds = new Set(people(a).map((c) => c.hairReference).filter(Boolean));
+        const hair = series.assets.filter((x) => x.id !== a.id && hairIds.has(x.id));
         const referenceIds = new Set(people(a).flatMap((c) => c.references));
         const references = series.assets.filter((x) => x.id !== a.id && referenceIds.has(x.id) && x.status === 'Approved');
         return `<article><div class="stage">${media(a)}</div><div class="info"><div class="line"><h2>${esc(a.title)} · v${a.version}</h2>${badge(a)}</div>
@@ -304,6 +306,7 @@ function inspect(items) {
         .map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`)
         .join('')}</dl>
       <a href="${a.file}" target="_blank" rel="noopener">Open original</a>
+      ${single ? hair.map((x) => button('versions:' + x.id + ':' + a.id, 'Compare with approved hair', 'columns-2', false, 'Compare with approved hair')).join('') : ''}
       ${single ? references.map((x) => button('versions:' + x.id + ':' + a.id, 'Compare with ' + x.title, 'columns-2', false, 'Compare with ' + esc(x.title))).join('') : ''}
       ${single ? related.map((x) => button('versions:' + a.id + ':' + x.id, 'Compare versions', 'columns-2', false, 'Compare with v' + x.version)).join('') : ''}</div></article>`;
       })

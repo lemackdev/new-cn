@@ -290,6 +290,10 @@ export function validateRepo(opts: ValidateOptions = {}): ValidateResult {
     }
   }
   for (const r of records.filter((x) => x.kind === 'animated-character' && schemaOk(x))) {
+    const hair = byId.get(r.data.hairReferenceId);
+    if (hair && (!hair.data.entityRefs?.includes(r.data.id) || hair.data.archive?.medium !== 'image')) {
+      err('hair-reference', 'Hair reference must be an archive image featuring this character', r.file);
+    }
     for (const a of (r.data.approvedModelSheetIds ?? []) as string[]) {
       const t = byId.get(a);
       if (t && t.data.approvalStatus !== 'approved') err('asset-not-approved', `approvedModelSheetIds -> "${a}" is ${t.data.approvalStatus}`, r.file);

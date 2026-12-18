@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-theo-design-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-theo"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/theo-design-v1.png",
+  "sha256": "1e9cdd3720617fead15c051af6f86cf157d86d429ca9ea633071ce09911fa779",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Theo Design and Color Studies",
+    "description": "The dropped shoulders of a sage hoodie and a slouching cap contrast with the straight legs and angular sketchbook. Includes the working palette and two early blue-pencil alternatives.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "theo",
+      "full body",
+      "palette",
+      "early alternatives",
+      "color key"
+    ]
+  }
+}

@@ -7,6 +7,9 @@
     },
     {
       "ref": "agatha-obviously-visual-direction"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -28,7 +31,11 @@
     "creator": null,
     "medium": "image",
     "category": "designs",
-    "status": "Approved"
+    "status": "Approved",
+    "decision": "Agatha’s original hairstyle now belongs to Amanda. Use loose curls for Agatha. Other lineup details remain in effect."
   },
-  "continuityNotes": "Initially cataloged as an exploration. The original, unchanged reference now establishes character appearance."
+  "continuityNotes": "Initially cataloged as an exploration. The original, unchanged reference now establishes character appearance.",
+  "retconIds": [
+    "agatha-obviously-hair-update"
+  ]
 }

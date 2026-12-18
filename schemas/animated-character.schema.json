@@ -28,6 +28,7 @@
     "familyRelationshipIds": { "$ref": "common.schema.json#/$defs/idArray" },
     "relationshipIds": { "$ref": "common.schema.json#/$defs/idArray" },
     "physicalAppearance": { "$ref": "common.schema.json#/$defs/maybeString" },
+    "hairReferenceId": { "$ref": "common.schema.json#/$defs/stableId", "description": "Approved hairstyle only. Takes precedence over hair on other sheets without approving the entire reference." },
     "silhouette": { "$ref": "common.schema.json#/$defs/maybeString" },
     "bodyProportions": { "$ref": "common.schema.json#/$defs/maybeString" },
     "facialConstruction": { "$ref": "common.schema.json#/$defs/maybeString" },

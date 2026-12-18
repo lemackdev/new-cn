@@ -1,0 +1,28 @@
+{
+  "id": "agatha-obviously-amanda-agatha",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "participantIds": [
+    "agatha-obviously-amanda",
+    "agatha-obviously-agatha"
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "category": "family",
+  "subtype": "mother-daughter",
+  "states": [
+    {
+      "from": null,
+      "to": null,
+      "description": "Amanda is Agatha’s mother.",
+      "sources": [
+        {
+          "ref": "agatha-obviously-amanda-brief"
+        }
+      ]
+    }
+  ]
+}

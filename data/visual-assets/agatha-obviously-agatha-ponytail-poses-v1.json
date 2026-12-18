@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-agatha-ponytail-poses-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "pose",
+  "path": "assets/animated-series/agatha-obviously/poses/agatha-ponytail-poses-v1.png",
+  "sha256": "833d1c30de6f2239b62a69c1121e1e32ade4abf784cbf9c2ce23682c4c6b9a10",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Ponytail with Bangs Poses",
+    "description": "Ponytail with Bangs study. Hands on hips, arms crossed and a palm-up shrug with a toothy grin.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "pose",
+      "agatha"
+    ]
+  }
+}

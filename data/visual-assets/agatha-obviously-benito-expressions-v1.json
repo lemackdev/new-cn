@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-benito-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-benito"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/benito-expressions-v1.png",
+  "sha256": "ee61d7245b5619ed9faa8c12598118b60b24f84b572eb1251db2a2c3e0437567",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Benito Expressions",
+    "description": "A plotting stare, mimicry, a wink, feigned innocence, disbelief and a triumphant squawk.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "benito",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

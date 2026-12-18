@@ -1,0 +1,33 @@
+{
+  "id": "agatha-obviously-agatha-expressions-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/agatha-expressions-v2.png",
+  "sha256": "5396263a61665b4b0e3ee049877219560f7925c71b9b24b4cff0f525f249cf55",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-agatha-expressions-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Expressions",
+    "description": "Six front-facing expressions with an upright head and level eye line. Smirk, skepticism, indifference, irritation, surprise and a closed-eye smile.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "agatha"
+    ]
+  }
+}

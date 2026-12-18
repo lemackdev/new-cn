@@ -1,0 +1,27 @@
+{
+  "id": "agatha-obviously-agatha-valerie",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "participantIds": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-valerie"
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "category": "rivalry",
+  "states": [
+    {
+      "from": null,
+      "to": null,
+      "description": "Valerie is Agatha’s main rival.",
+      "sources": [
+        {
+          "ref": "agatha-obviously-recurring-cast-brief"
+        }
+      ]
+    }
+  ]
+}

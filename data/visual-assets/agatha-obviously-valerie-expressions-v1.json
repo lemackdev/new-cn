@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-valerie-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-valerie"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/valerie-expressions-v1.png",
+  "sha256": "71b2ee1e605044d5ef572d46ff55916d2f365bcdb0adb4960cdcb7d61c611d9c",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Valerie Expressions",
+    "description": "A welcoming smile, a calculating glance, respect, hidden disappointment, laughter and a wink.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "valerie",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

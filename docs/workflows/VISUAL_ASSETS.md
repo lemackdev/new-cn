@@ -1,5 +1,7 @@
 # Visual Assets Workflow
 
+Check `hairReferenceId` first for hairstyle decisions. In `agatha-obviously-amanda-scale-v2`, Agatha wears loose black curls with curled bangs and Amanda wears Agatha's original long angular black hair. These hairstyles override older drawings. Other elements of the height study remain under review.
+
 For **Agatha, Obviously!**, check each character's `approvedModelSheetIds` before drawing. Preserve the original face, silhouette, color, proportions and established personality. Ask for explicit authorization before any redesign. When details are missing, keep proposed views and acting choices separate from character facts.
 
 Save each new generated material as `PROPOSED` with `approvalStatus: draft` and `archive.status: Under Review`. Promotion requires manual approval with a source. Record the tool credit separately from any fictional artist. Never infer an episode, production date or studio decision from a study. See `agatha-obviously-visual-direction` and the [archive workflow](../../website/README.md).

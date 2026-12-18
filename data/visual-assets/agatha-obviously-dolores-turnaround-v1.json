@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-dolores-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-dolores"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/dolores-turnaround-v1.png",
+  "sha256": "b76b09ab90353c10583a681a4ac23d7f77039797c3a4b4d88b7cafd69354047f",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Dolores Turnaround and Silhouettes",
+    "description": "Front, side, back and three-quarter views alongside silhouette and proportion studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "dolores",
+      "silhouette",
+      "proportions",
+      "rotation"
+    ]
+  }
+}

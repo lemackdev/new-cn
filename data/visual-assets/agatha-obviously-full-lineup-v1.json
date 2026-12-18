@@ -1,0 +1,49 @@
+{
+  "id": "agatha-obviously-full-lineup-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda",
+    "agatha-obviously-eleanor-parker",
+    "agatha-obviously-arthur-miller",
+    "agatha-obviously-agatha",
+    "agatha-obviously-maya",
+    "agatha-obviously-oliver",
+    "agatha-obviously-valerie",
+    "agatha-obviously-theo",
+    "agatha-obviously-kiwi",
+    "agatha-obviously-dexter",
+    "agatha-obviously-joaquim",
+    "agatha-obviously-chico",
+    "agatha-obviously-benito",
+    "agatha-obviously-dolores"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/full-lineup-v1.png",
+  "sha256": "42b80ad22f4e86f6c43c3ad450dc68dbf747a4700c878346a9cca3efe8ce67e6",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Complete Cast Height Comparison",
+    "description": "All fourteen characters on one baseline. Relative heights are provisional.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "lineup",
+      "height comparison"
+    ]
+  }
+}

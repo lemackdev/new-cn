@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-amanda-scale-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda",
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/amanda-scale-v1.png",
+  "sha256": "d6340850415afe89b15a2839a7ed820cceb80ab027defb0893466c46e10efe8c",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda and Agatha Height Study",
+    "description": "Mother and daughter share a baseline. The relative scale is a proposal and establishes no measurements.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "amanda",
+      "height comparison",
+      "lineup"
+    ]
+  }
+}

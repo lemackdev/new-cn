@@ -1,0 +1,27 @@
+{
+  "id": "agatha-obviously-dexter-benito",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "participantIds": [
+    "agatha-obviously-dexter",
+    "agatha-obviously-benito"
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "category": "other",
+  "states": [
+    {
+      "from": null,
+      "to": null,
+      "description": "Dexter dreams of catching Benito, but Benito regularly outsmarts him.",
+      "sources": [
+        {
+          "ref": "agatha-obviously-recurring-cast-brief"
+        }
+      ]
+    }
+  ]
+}

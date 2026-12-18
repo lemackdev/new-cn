@@ -66,6 +66,7 @@ export const KINDS: KindDef[] = [
   { kind: 'animated-character', dir: 'animated-characters', schema: 'animated-character', layer: 'inner', seriesScoped: true, refs: [SRC, RET, SERIES,
     { path: 'voiceActorIds[]', targets: ['character'] },
     { path: 'approvedModelSheetIds[]', targets: ['visual-asset'] },
+    { path: 'hairReferenceId', targets: ['visual-asset'], sameSeries: true },
     { path: 'familyRelationshipIds[]', targets: ['relationship'] },
     { path: 'relationshipIds[]', targets: ['relationship'] },
     { path: 'firstAppearance.animatedEpisodeId', targets: ['animated-episode'], sameSeries: true }] },

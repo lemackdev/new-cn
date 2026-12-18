@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-dolores-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-dolores"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/dolores-acting-v1.png",
+  "sha256": "7f1c717526ce5b508bc148a6698872301ae3c562df89ca78d0f3d7b0f41f873c",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Dolores Expressions and Poses",
+    "description": "Four facial reactions and three poses. Dolores stretches to speak, taps a foot and marches ahead.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "dolores",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

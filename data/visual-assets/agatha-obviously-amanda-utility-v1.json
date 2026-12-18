@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-amanda-utility-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/amanda-utility-v1.png",
+  "sha256": "6f24fc684353af3e4094841862c4b3c260622c9a966f168a3cd5df49cf05c2f0",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Utility Mode",
+    "description": "Amanda tightens a stool screw with a retractable driver. Close-ups explore a concealed bit drawer and a folding grabber.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "amanda",
+      "prosthesis",
+      "utility",
+      "retractable tools"
+    ]
+  }
+}

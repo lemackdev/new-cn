@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-amanda-design-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "character-portrait",
+  "path": "assets/animated-series/agatha-obviously/concept-art/amanda-design-v1.png",
+  "sha256": "f4683fa088bac08206c37938d8dc359664c6f5ee357c780ebb693d3bd2093bd5",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Character Design",
+    "description": "Full-body study of Agatha’s mother. A swept bob, yellow barrette and coral shirt frame a raised eyebrow. The culottes keep the attachment of her right prosthesis out of view.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "character-portrait",
+      "amanda"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "agatha-obviously-amanda-outfits-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/amanda-outfits-v1.png",
+  "sha256": "95762823ee737b4f772fc59f129072791f9418e33bfc1f909fae28df6f2d85a0",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Casual Outfits",
+    "description": "A striped tee with coral culottes, a golden cardigan with cuffed denim and a lavender sweatshirt with plum trousers. Each look keeps the same shoes and right prosthesis.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "amanda",
+      "wardrobe",
+      "casual wear"
+    ]
+  }
+}

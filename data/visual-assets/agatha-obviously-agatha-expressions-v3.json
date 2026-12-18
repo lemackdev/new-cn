@@ -1,0 +1,33 @@
+{
+  "id": "agatha-obviously-agatha-expressions-v3",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/agatha-expressions-v3.png",
+  "sha256": "ed12ff2ced08357e642071431f0cc71a3b047b6368a2f36acf11cdfac52e8f43",
+  "approvalStatus": "draft",
+  "version": 3,
+  "supersedes": "agatha-obviously-agatha-expressions-v2",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Expressions",
+    "description": "Six upright expressions with direct eye contact, left and right glances, and three toothy smiles.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "agatha"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-maya-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-maya"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/maya-turnaround-v1.png",
+  "sha256": "90f3a217cad5d4ced2eea7bb399c91f97a7642de6592a3821764f381c482be05",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Maya Turnaround and Silhouettes",
+    "description": "Front, side, back and three-quarter views alongside silhouette and proportion studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "maya",
+      "silhouette",
+      "proportions",
+      "rotation"
+    ]
+  }
+}

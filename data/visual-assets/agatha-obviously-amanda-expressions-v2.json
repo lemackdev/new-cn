@@ -1,0 +1,44 @@
+{
+  "id": "agatha-obviously-amanda-expressions-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/amanda-expressions-v2.png",
+  "sha256": "da8543d52b24a5ad0cc2f35f9d13724b47c6e189a105c6e2e22f72f66c8cf34a",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-amanda-expressions-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Expressions",
+    "description": "Reassurance, tested patience, laughter, mischief, alarm and a mock scolding.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "amanda",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

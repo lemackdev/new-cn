@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-joaquim-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-joaquim"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/joaquim-expressions-v1.png",
+  "sha256": "e5f2d6dc10815c24dd8274a86f760267578c5d202d20923800ba3f433b855265",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Joaquim Expressions",
+    "description": "Delight, confusion, pleading, a yawn, bliss and surprise.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "joaquim",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

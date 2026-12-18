@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-benito-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-benito"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/benito-acting-v1.png",
+  "sha256": "3fbabbb1bc9ba90c86ef95b13cbdfc053a14e00e81ab4cc64abf4b592fd28734",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Benito Expressions and Poses",
+    "description": "Four facial reactions and three poses. Benito bows, leans in to tease and takes flight.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "benito",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

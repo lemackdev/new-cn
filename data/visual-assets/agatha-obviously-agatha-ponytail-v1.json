@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-agatha-ponytail-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/agatha-ponytail-v1.png",
+  "sha256": "c1239876892b368015fe4cdafe0d6639143d89ba7a271dc9199f6a038af7489b",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha with a Ponytail and Bangs",
+    "description": "Alternate hairstyle study with a high ponytail, purple tie and angular bangs across the six expressions from v3.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "agatha"
+    ]
+  }
+}

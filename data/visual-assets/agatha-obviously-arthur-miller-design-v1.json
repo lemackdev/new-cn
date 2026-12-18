@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-arthur-miller-design-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-arthur-miller"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/arthur-miller-design-v1.png",
+  "sha256": "ce6af275be9cefdcb0c9e4e61a7d3d39d323ece8477f3d920bd25d6e4e3d5aa1",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Arthur Miller Design and Color Studies",
+    "description": "A rounded stance and two tufts of hair frame Mr. Miller’s prized VHS tape. Includes the working palette and two early blue-pencil alternatives.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "arthur-miller",
+      "full body",
+      "palette",
+      "early alternatives",
+      "color key"
+    ]
+  }
+}

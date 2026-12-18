@@ -1,0 +1,38 @@
+{
+  "id": "agatha-obviously-adults-lineup-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda",
+    "agatha-obviously-eleanor-parker",
+    "agatha-obviously-arthur-miller"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/adults-lineup-v1.png",
+  "sha256": "47568d355d75dc0694f1065cdf4f4f22a54b8e218a668ffd7a19b4735d7cc289",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Adults Lineup",
+    "description": "Amanda, Eleanor Parker and Arthur Miller in a shared scale study.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "lineup",
+      "height comparison"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-valerie-design-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-valerie"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/valerie-design-v1.png",
+  "sha256": "5a5195dc6b1087de80bbfdaa40e98f9e106b9b0d9075cda9dd85984d940bff64",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Valerie Design and Color Studies",
+    "description": "The curve of the bob repeats in the hem of the raspberry dress. The upright stance carries her confidence. Includes the working palette and two early blue-pencil alternatives.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "valerie",
+      "full body",
+      "palette",
+      "early alternatives",
+      "color key"
+    ]
+  }
+}

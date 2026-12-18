@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-arthur-miller-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-arthur-miller"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/arthur-miller-acting-v1.png",
+  "sha256": "587f57e9a13edccc3a14c52eccb10b5e001af511ff65df666c8aede21ca0943a",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Arthur Miller Expressions and Poses",
+    "description": "Four facial reactions and three poses. Arthur hugs his tapes, inspects a cartridge and waves.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "arthur-miller",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-oliver-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-oliver"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/oliver-expressions-v1.png",
+  "sha256": "f69be52161d09692589c7f88d6562e0b93ec80174814d4ae7c560a748b37d26e",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Oliver Expressions",
+    "description": "Confidence, a conspiratorial whisper, panic, concentration, laughter and guilt.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "oliver",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

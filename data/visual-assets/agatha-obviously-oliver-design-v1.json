@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-oliver-design-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-oliver"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/oliver-design-v1.png",
+  "sha256": "635dd6a6fcd71a57c365a533b0e56c8a086cc5b9bbe9ecf81a471aa4a31a658d",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Oliver Design and Color Studies",
+    "description": "A backward cap, high vest collar and oversized pockets frame a handmade pocket game. Includes the working palette and two early blue-pencil alternatives.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "oliver",
+      "full body",
+      "palette",
+      "early alternatives",
+      "color key"
+    ]
+  }
+}

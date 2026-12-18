@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-dolores-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-dolores"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/dolores-expressions-v1.png",
+  "sha256": "451bd11ff2908d0db63a76b47063e1833f0777960f1a0308cd7c681849d994f3",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Dolores Expressions",
+    "description": "Exasperation, a juicy revelation, suspicion, an interruption, frustration and satisfaction.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "dolores",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

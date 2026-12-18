@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-theo-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-theo"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/theo-acting-v1.png",
+  "sha256": "2d0473663199e1e80f1d11a3cef47012e89b29c7146ae96e99d775575128a30c",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Theo Expressions and Poses",
+    "description": "Four facial reactions and three poses. Theo sketches, shrugs and leans back to watch.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "theo",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

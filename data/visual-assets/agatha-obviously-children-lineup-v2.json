@@ -1,0 +1,41 @@
+{
+  "id": "agatha-obviously-children-lineup-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-maya",
+    "agatha-obviously-oliver",
+    "agatha-obviously-valerie",
+    "agatha-obviously-theo"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/children-lineup-v2.png",
+  "sha256": "0ddbf7cad0982fed877f0d9dabf69d4c5c0d681c2124a754474c1505803ef7cc",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-children-lineup-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Children Lineup",
+    "description": "Agatha, Maya, Oliver, Valerie and Theo share a baseline. Agatha wears her original skirt and sneakers with her curls.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "lineup",
+      "height comparison"
+    ]
+  }
+}

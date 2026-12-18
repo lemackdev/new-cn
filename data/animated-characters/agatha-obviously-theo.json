@@ -4,11 +4,17 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "theo",
   "fullName": "Theo",
   "characterGroup": "Humans",
-  "species": "Human"
+  "species": "Human",
+  "age": "Child",
+  "personality": "Calm, creative and observant, with a dry, sarcastic sense of humor. Often spots absurdity first.",
+  "bodyLanguage": "Relaxed posture and understated facial reactions."
 }

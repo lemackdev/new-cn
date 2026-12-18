@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-eleanor-parker-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-eleanor-parker"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/eleanor-parker-turnaround-v1.png",
+  "sha256": "ca9ba335344d6e113eabd92b4e35a4b35e34d8df9574e723435c9d5057c34435",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Eleanor Parker Turnaround and Silhouettes",
+    "description": "Front, side, back and three-quarter views alongside silhouette and proportion studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "eleanor-parker",
+      "silhouette",
+      "proportions",
+      "rotation"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-eleanor-parker-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-eleanor-parker"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/eleanor-parker-expressions-v1.png",
+  "sha256": "8ba2aa747d3234c1027fbe69071ca2e4566039bef55def322a6e8ef94522ca5e",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Eleanor Parker Expressions",
+    "description": "An unimpressed stare, a warning glance, a dry retort, approval, frustration and a rare grin.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "eleanor-parker",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-amanda-magnet-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "pose",
+  "path": "assets/animated-series/agatha-obviously/poses/amanda-magnet-v1.png",
+  "sha256": "e0bb3d2ee016873c819358e276ebe3b63a44322cb6f4872a26f49e9e4d59af38",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Magnet Mode",
+    "description": "Keys, cutlery and paper clips rush toward Amanda’s right leg. A second pose tests magnetic attachment to the fridge.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "pose",
+      "amanda",
+      "prosthesis",
+      "magnet",
+      "attachment"
+    ]
+  }
+}

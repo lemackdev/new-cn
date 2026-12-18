@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-agatha-curls-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/agatha-curls-v1.png",
+  "sha256": "d3197f35d7fbe17b830f1879361010a08513c42d3d31038b6f93c4401810a9f2",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha with Curly Hair",
+    "description": "Alternate hairstyle study with loose black curls and a curled fringe across the six expressions from v3.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "agatha"
+    ]
+  }
+}

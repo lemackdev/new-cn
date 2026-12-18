@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-eleanor-parker-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-eleanor-parker"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/eleanor-parker-acting-v1.png",
+  "sha256": "09392a4397a1d5c7517cb04c730eb87a79bb946beb1c6ddea2168dc4467c0c03",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Eleanor Parker Expressions and Poses",
+    "description": "Four facial reactions and three poses. Eleanor checks the time, raises a finger and folds her arms.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "eleanor-parker",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

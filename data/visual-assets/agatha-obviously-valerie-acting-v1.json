@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-valerie-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-valerie"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/valerie-acting-v1.png",
+  "sha256": "6395120ff79f47f22df3fc4731fc7be2da6196f164d1d5aca4da5a71c7d2d900",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Valerie Expressions and Poses",
+    "description": "Four facial reactions and three poses. Valerie bows, folds her arms and offers a handshake.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "valerie",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

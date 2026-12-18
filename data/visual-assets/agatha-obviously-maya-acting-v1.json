@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-maya-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-maya"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/maya-acting-v1.png",
+  "sha256": "dc030a4bcbe4ecabf0ae9a24b570ee0d54bb6d137d5cfd49ae04fca826929bf8",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Maya Expressions and Poses",
+    "description": "Four facial reactions and three poses. Maya crouches for the start, holds up a hand in protest and leaps in victory.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "maya",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

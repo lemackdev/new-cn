@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-agatha-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/agatha-turnaround-v1.png",
+  "sha256": "fe9f848eb5c8d82c41bb16031404cabcf717aae48ae51111d0ce975cbfa3547c",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Turnaround",
+    "description": "Three-quarter, front, left profile and back views in the hands-on-hips stance. Angles beyond the lineup are proposed for review.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "agatha"
+    ]
+  }
+}

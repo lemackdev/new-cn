@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-theo-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-theo"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/theo-turnaround-v1.png",
+  "sha256": "e93e0fd503164be371abc9ffd12d22efb8c1995afb34039bcfa12c52c2fd15ae",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Theo Turnaround and Silhouettes",
+    "description": "Front, side, back and three-quarter views alongside silhouette and proportion studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "theo",
+      "silhouette",
+      "proportions",
+      "rotation"
+    ]
+  }
+}

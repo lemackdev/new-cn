@@ -1,0 +1,34 @@
+{
+  "id": "agatha-obviously-amanda-palette-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/amanda-palette-v1.png",
+  "sha256": "91054d82471d9ca30af6108c93d0ca42c305595dc63fcfe3196b9e50545d363f",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Color Key",
+    "description": "Working colors sampled at the centers of the eight swatches. Ink #0D0D0D, skin #FDC493, coral #F2715F, teal #195D63, gold #FED05D, ivory #FEF2DE, graphite #656668 and mint #BBF1CD.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "amanda",
+      "palette",
+      "color reference"
+    ]
+  }
+}

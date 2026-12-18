@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-theo-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-theo"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/theo-expressions-v1.png",
+  "sha256": "0468b75d3a0b11a90fd7647f81f274c31af734c46e200873dda6ba476dc65de5",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Theo Expressions",
+    "description": "Deadpan, skepticism, an eye roll, suppressed laughter, surprise and a crooked smile.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "theo",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

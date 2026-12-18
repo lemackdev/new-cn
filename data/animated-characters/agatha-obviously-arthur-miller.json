@@ -4,11 +4,26 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "arthur-miller",
   "fullName": "Arthur Miller",
   "characterGroup": "Humans",
-  "species": "Human"
+  "species": "Human",
+  "age": "Adult",
+  "narrativeRole": "Neighbor known as Mr. Miller and Benito’s owner",
+  "personality": "Friendly and eccentric. Sometimes obsessive about his collections.",
+  "interests": [
+    "VHS tapes",
+    "Retro video games",
+    "Old electronics",
+    "Memorabilia from the 1990s and 2000s"
+  ],
+  "relationshipIds": [
+    "agatha-obviously-arthur-miller-benito"
+  ]
 }

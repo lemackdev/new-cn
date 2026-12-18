@@ -1,0 +1,42 @@
+{
+  "id": "agatha-obviously-amanda-scale-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda",
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/amanda-scale-v2.png",
+  "sha256": "28bbbac47a2cdae6aacadaeb6bf23db4ffae80eaa62e57062a47cb1e28783cf5",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-amanda-scale-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda and Agatha Height Study",
+    "description": "Mother and daughter on a shared baseline. The hairstyles are approved. Relative heights and other design details remain under review.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "amanda",
+      "height comparison",
+      "curly hair",
+      "long hair",
+      "hairstyles"
+    ],
+    "decision": "Agatha wears loose black curls with a curled fringe. Amanda wears Agatha’s original long, straight black hair with angular bangs and pointed ends."
+  }
+}

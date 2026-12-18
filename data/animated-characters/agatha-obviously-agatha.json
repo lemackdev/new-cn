@@ -7,6 +7,15 @@
     },
     {
       "ref": "agatha-obviously-visual-direction"
+    },
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -22,5 +31,17 @@
   ],
   "approvedModelSheetIds": [
     "agatha-obviously-lineup-v1"
+  ],
+  "familyRelationshipIds": [
+    "agatha-obviously-amanda-agatha"
+  ],
+  "physicalAppearance": "Loose black curls with a curled fringe.",
+  "hairReferenceId": "agatha-obviously-amanda-scale-v2",
+  "retconIds": [
+    "agatha-obviously-hair-update"
+  ],
+  "relationshipIds": [
+    "agatha-obviously-agatha-maya",
+    "agatha-obviously-agatha-valerie"
   ]
 }

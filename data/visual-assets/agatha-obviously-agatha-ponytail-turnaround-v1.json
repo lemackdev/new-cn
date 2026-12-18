@@ -1,0 +1,32 @@
+{
+  "id": "agatha-obviously-agatha-ponytail-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/agatha-ponytail-turnaround-v1.png",
+  "sha256": "cebcf9beb35fd0e6e0b4d54d3145e4af41a3d37ccee6a870fec3e7579c716f27",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Ponytail with Bangs Turnaround",
+    "description": "Ponytail with Bangs study. Three-quarter, front, profile and back views of the alternate hairstyle.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "agatha"
+    ]
+  }
+}

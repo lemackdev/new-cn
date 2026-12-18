@@ -1,0 +1,27 @@
+{
+  "id": "agatha-obviously-agatha-maya",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "participantIds": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-maya"
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "category": "friendship",
+  "states": [
+    {
+      "from": null,
+      "to": null,
+      "description": "Maya is Agatha’s best friend.",
+      "sources": [
+        {
+          "ref": "agatha-obviously-recurring-cast-brief"
+        }
+      ]
+    }
+  ]
+}

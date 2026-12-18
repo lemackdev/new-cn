@@ -4,10 +4,20 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "dolores",
   "fullName": "Dolores",
-  "characterGroup": "Animals"
+  "characterGroup": "Animals",
+  "species": "Turtle",
+  "personality": "Impatient, talkative, nosy and unusually well informed about the neighborhood.",
+  "bodyLanguage": "Impatient reactions contrast with slow movement.",
+  "canSpeak": true,
+  "notes": [
+    "Female turtle."
+  ]
 }

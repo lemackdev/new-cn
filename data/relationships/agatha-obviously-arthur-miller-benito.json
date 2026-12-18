@@ -1,0 +1,27 @@
+{
+  "id": "agatha-obviously-arthur-miller-benito",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "participantIds": [
+    "agatha-obviously-arthur-miller",
+    "agatha-obviously-benito"
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "category": "ownership",
+  "states": [
+    {
+      "from": null,
+      "to": null,
+      "description": "Arthur Miller owns Benito.",
+      "sources": [
+        {
+          "ref": "agatha-obviously-recurring-cast-brief"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-maya-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-maya"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/maya-expressions-v1.png",
+  "sha256": "2e3276d655b8d576faf66a924a1244fb70dab0a8f2a3142181bb683a27ba0195",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Maya Expressions",
+    "description": "A competitive grin, catching her breath, disagreement, defeat, victory and resolve.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "maya",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

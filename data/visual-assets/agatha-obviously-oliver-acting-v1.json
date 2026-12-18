@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-oliver-acting-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-oliver"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/oliver-acting-v1.png",
+  "sha256": "1c23d7503bdb4c045266bfa70ef7b17136a0b9344b6da70a8680e124aef8f513",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Oliver Expressions and Poses",
+    "description": "Four facial reactions and three poses. Oliver concentrates on his game, announces an idea and shows off a homemade antenna.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "oliver",
+      "facial expressions",
+      "poses",
+      "acting"
+    ]
+  }
+}

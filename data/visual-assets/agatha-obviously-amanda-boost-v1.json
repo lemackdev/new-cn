@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-amanda-boost-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "pose",
+  "path": "assets/animated-series/agatha-obviously/poses/amanda-boost-v1.png",
+  "sha256": "0af06221bad796d9660267f53139b67edcba8735f814ee1f9b3a4ea2024252a5",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Boost Mode",
+    "description": "Amanda stores kinetic energy as she crouches, then releases it in a jump to reach the last sock on the clothesline.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "pose",
+      "amanda",
+      "prosthesis",
+      "boost",
+      "kinetic energy"
+    ]
+  }
+}

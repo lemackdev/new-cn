@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-children-lineup-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-maya",
+    "agatha-obviously-oliver",
+    "agatha-obviously-valerie",
+    "agatha-obviously-theo"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/children-lineup-v1.png",
+  "sha256": "20b3aeb8db91a6dbfd7fdc9d763e75a900935226d41d4b1e247a11ce30e3fb33",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Children Lineup",
+    "description": "First pass with a belt and striped tights on Agatha. See version 2 for her original outfit.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "lineup",
+      "height comparison"
+    ]
+  }
+}

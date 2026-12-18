@@ -4,10 +4,25 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "benito",
   "fullName": "Benito",
-  "characterGroup": "Animals"
+  "characterGroup": "Animals",
+  "species": "Latin American parrot",
+  "physicalAppearance": "Green plumage.",
+  "personality": "Charismatic, clever, provocative and mischievous.",
+  "canSpeak": true,
+  "notes": [
+    "Occasionally speaks Spanish and imitates other voices.",
+    "Dexter dreams of catching Benito, who regularly outsmarts him."
+  ],
+  "relationshipIds": [
+    "agatha-obviously-arthur-miller-benito",
+    "agatha-obviously-dexter-benito"
+  ]
 }

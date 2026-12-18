@@ -1,0 +1,35 @@
+{
+  "id": "agatha-obviously-arthur-miller-turnaround-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-arthur-miller"
+  ],
+  "assetType": "turnaround",
+  "path": "assets/animated-series/agatha-obviously/turnarounds/arthur-miller-turnaround-v1.png",
+  "sha256": "7a790cf4134cb2c30013ec84e19c48b696ea1e20508b6add914a86c271f29320",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Arthur Miller Turnaround and Silhouettes",
+    "description": "Front, side, back and three-quarter views alongside silhouette and proportion studies.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "turnaround",
+      "arthur-miller",
+      "silhouette",
+      "proportions",
+      "rotation"
+    ]
+  }
+}

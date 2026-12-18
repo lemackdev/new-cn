@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-amanda-prosthesis-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/amanda-prosthesis-v1.png",
+  "sha256": "3d0dc473eeb31930b439f930840502bd1389532ecbf9cb0022aeeaa0e2a76296",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda’s Right Prosthesis",
+    "description": "Front, side and rear exterior views with a separate control detail. A coral button sits above three mint indicators. The cuff hides the attachment and leaves the amputation level open.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "amanda",
+      "right leg",
+      "prosthesis",
+      "controls",
+      "inactive"
+    ]
+  }
+}

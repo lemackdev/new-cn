@@ -1,0 +1,50 @@
+{
+  "id": "agatha-obviously-agatha-expressions-v4",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
+    },
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/agatha-expressions-v4.png",
+  "sha256": "35044aa371b4102a2c599d1766f451cba97145248a62902fb0db991bb7f2c58e",
+  "approvalStatus": "draft",
+  "version": 4,
+  "supersedes": "agatha-obviously-agatha-expressions-v3",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Expressions",
+    "description": "Suspicion, laughter, nerves, determination, feigned innocence and a gentle smile.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "agatha",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

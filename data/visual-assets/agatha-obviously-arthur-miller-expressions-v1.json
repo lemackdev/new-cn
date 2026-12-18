@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-arthur-miller-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-arthur-miller"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/arthur-miller-expressions-v1.png",
+  "sha256": "27601e6a5ba4c677584b1bcddc8db0e11b6ee410ada36a65ea3eb7358730ed72",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Arthur Miller Expressions",
+    "description": "Nostalgia, intense focus, horror, suspicion, affection and laughter.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "arthur-miller",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

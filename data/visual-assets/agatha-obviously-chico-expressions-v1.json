@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-chico-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-chico"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/chico-expressions-v1.png",
+  "sha256": "650063924db03f13d5d7c537700faa0e1a4a8f6fa26117fbbc498866da118b96",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Chico Expressions",
+    "description": "Anger, a sharp bark, a smug grin, surprise, worry and contentment.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "chico",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

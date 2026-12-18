@@ -1,0 +1,33 @@
+{
+  "id": "agatha-obviously-agatha-poses-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-agatha"
+  ],
+  "assetType": "pose",
+  "path": "assets/animated-series/agatha-obviously/poses/agatha-poses-v2.png",
+  "sha256": "6405399331952fcb2be3934548aa9b8483d61fa0fdc6b2471cac1dde92f8fe70",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-agatha-poses-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Agatha Pose Sheet",
+    "description": "Upright, front-facing heads across three poses. Hands on hips with a closed-mouth smirk, folded arms with a skeptical frown and a palm-up shrug with a toothy grin.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "pose",
+      "agatha"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-eleanor-parker-design-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-eleanor-parker"
+  ],
+  "assetType": "concept-art",
+  "path": "assets/animated-series/agatha-obviously/concept-art/eleanor-parker-design-v1.png",
+  "sha256": "849ccb695cffd58ee2b26ce75bdbdd2d953d8caaef9278b4f1f62e79d0c02fc0",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Eleanor Parker Design and Color Studies",
+    "description": "A silver wedge haircut and asymmetrical cobalt tunic give Mrs. Parker a sharp outline even when she stands still. Includes the working palette and two early blue-pencil alternatives.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "designs",
+    "status": "Under Review",
+    "tags": [
+      "concept-art",
+      "eleanor-parker",
+      "full body",
+      "palette",
+      "early alternatives",
+      "color key"
+    ]
+  }
+}

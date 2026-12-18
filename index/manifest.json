@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "note": "Derived data. Regenerate with `npm run canon:prepare`. Not canon.",
   "counts": {
+    "relationship": 5,
     "animated-series": 1,
     "animated-character": 14,
-    "visual-asset": 11,
-    "source": 2
+    "visual-asset": 79,
+    "source": 6,
+    "retcon": 1
   },
-  "sourceHash": "f6975fcd3ce82fb418582068c618935eabdb504afba4e590c417b592f9d7eeb2"
+  "sourceHash": "ecdd2b8c2b43d437c09afa3d299bcde065ac5adb6b6e5dd3f7ee3d8315d6f5e4"
 }

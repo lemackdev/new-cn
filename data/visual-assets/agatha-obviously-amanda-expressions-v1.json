@@ -1,0 +1,34 @@
+{
+  "id": "agatha-obviously-amanda-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/amanda-expressions-v1.png",
+  "sha256": "afe0c6f86eb25b25580b8a9b64c3da5d4a1fb70abf6fe8cd7d108c5566a8909b",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Expressions",
+    "description": "Six acting studies for Amanda, from a knowing grin and patient side glance to a tender smile, skepticism, surprise and laughter.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "amanda",
+      "acting",
+      "facial expressions"
+    ]
+  }
+}

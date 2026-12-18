@@ -7,6 +7,9 @@
     },
     {
       "ref": "agatha-obviously-visual-direction"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -16,5 +19,8 @@
   "pilotCast": true,
   "approvedModelSheetIds": [
     "agatha-obviously-lineup-v1"
+  ],
+  "relationshipIds": [
+    "agatha-obviously-dexter-benito"
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "agatha-obviously-dexter-expressions-v2",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-dexter"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/dexter-expressions-v2.png",
+  "sha256": "244b7d8090805d400f95c66f3c2b746d5c75eb7f9032cb688494fffae946360a",
+  "approvalStatus": "draft",
+  "version": 2,
+  "supersedes": "agatha-obviously-dexter-expressions-v1",
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Dexter Expressions",
+    "description": "Indifference, hunting focus, shock, smug satisfaction, frustration and sleepiness.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "dexter",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

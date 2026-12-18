@@ -1,0 +1,20 @@
+{
+  "id": "agatha-obviously-hair-update",
+  "canonStatus": "APPROVED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-hairstyles"
+    }
+  ],
+  "status": "applied",
+  "affectedRecordIds": [
+    "agatha-obviously-agatha",
+    "agatha-obviously-amanda",
+    "agatha-obviously-lineup-v1"
+  ],
+  "summary": "Reassign the original long hairstyle to Amanda and use curls for Agatha.",
+  "previousState": "Agatha wore long angular hair in the approved lineup. Amanda’s bob was exploratory.",
+  "newState": "Agatha wears loose black curls with a curled fringe. Amanda wears Agatha’s original long, straight black hair with angular bangs and pointed ends.",
+  "reason": "Explicit selection following the second height study.",
+  "date": null
+}

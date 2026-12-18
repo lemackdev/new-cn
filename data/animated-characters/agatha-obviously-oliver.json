@@ -4,11 +4,22 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "oliver",
   "fullName": "Oliver",
   "characterGroup": "Humans",
-  "species": "Human"
+  "species": "Human",
+  "age": "Child",
+  "personality": "Creative, eccentric and sometimes overconfident about his inventions.",
+  "interests": [
+    "Video games",
+    "Electronics",
+    "Inventions",
+    "Absurd conspiracy theories"
+  ]
 }

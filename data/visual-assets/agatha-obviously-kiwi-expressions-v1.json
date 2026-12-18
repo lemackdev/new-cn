@@ -1,0 +1,40 @@
+{
+  "id": "agatha-obviously-kiwi-expressions-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-expression-brief"
+    },
+    {
+      "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-visual-direction"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-kiwi"
+  ],
+  "assetType": "expression",
+  "path": "assets/animated-series/agatha-obviously/expressions/kiwi-expressions-v1.png",
+  "sha256": "a73a6daa6736cd8f2678790f75bf3726ba00993a26b35718579a16a0b1317aa3",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Kiwi Expressions",
+    "description": "A blank stare, annoyance, surprise, contentment, suspicion and a sleepy yawn.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "expression",
+      "kiwi",
+      "six expressions",
+      "expression library"
+    ]
+  }
+}

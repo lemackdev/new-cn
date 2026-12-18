@@ -4,6 +4,12 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    },
+    {
+      "ref": "agatha-obviously-hairstyles"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
@@ -11,5 +17,25 @@
   "fullName": "Amanda",
   "characterGroup": "Humans",
   "pilotCast": true,
-  "species": "Human"
+  "species": "Human",
+  "age": "Adult",
+  "narrativeRole": "Agatha’s mother",
+  "personality": "Loving, charismatic, intelligent and independent. Patient, sarcastic and naturally funny. A responsible, confident and resourceful mother who sometimes joins in Agatha’s chaos and has interests and adventures of her own.",
+  "physicalAppearance": "Amanda is an amputee who uses a modular prosthesis on her anatomical right leg. She wears long, straight black hair with angular bangs and pointed ends.",
+  "notes": [
+    "Her disability is an everyday part of her life. Her abilities do not establish a superhero role.",
+    "Boost stores kinetic energy from movement for extraordinary jumps and short bursts of speed.",
+    "Magnet attracts metallic objects and lets Amanda attach herself to metal surfaces. Other nearby objects can come along unexpectedly.",
+    "Utility includes retractable tools, small devices, interchangeable components and hidden compartments.",
+    "Amanda uses the technology for household tasks. It can malfunction, run out of power or activate the wrong mode.",
+    "Agatha does not know every function. Additional capabilities may emerge gradually.",
+    "Keep the amputation level and origin open. Cover the attachment. The right prosthesis appears viewer left from the front and viewer right from behind. Never mirror drawings."
+  ],
+  "familyRelationshipIds": [
+    "agatha-obviously-amanda-agatha"
+  ],
+  "hairReferenceId": "agatha-obviously-amanda-scale-v2",
+  "retconIds": [
+    "agatha-obviously-hair-update"
+  ]
 }

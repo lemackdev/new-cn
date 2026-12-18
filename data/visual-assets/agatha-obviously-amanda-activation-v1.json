@@ -1,0 +1,36 @@
+{
+  "id": "agatha-obviously-amanda-activation-v1",
+  "canonStatus": "PROPOSED",
+  "sources": [
+    {
+      "ref": "agatha-obviously-amanda-brief"
+    }
+  ],
+  "animatedSeriesId": "agatha-obviously",
+  "entityRefs": [
+    "agatha-obviously-amanda"
+  ],
+  "assetType": "model-sheet",
+  "path": "assets/animated-series/agatha-obviously/model-sheets/amanda-activation-v1.png",
+  "sha256": "ceb0e7576913115095fc386202639fa3451758c8c5e169d63e27c72cba3e6348",
+  "approvalStatus": "draft",
+  "version": 1,
+  "createdAt": null,
+  "archive": {
+    "publicDisplayApproved": true,
+    "title": "Amanda Mechanical Activation",
+    "description": "Four stages of the right leg’s Utility mode. The indicator lights up, the hatch opens and the driver extends from the shell.",
+    "creator": "OpenAI ImageGen",
+    "medium": "image",
+    "category": "models",
+    "status": "Under Review",
+    "tags": [
+      "model-sheet",
+      "amanda",
+      "prosthesis",
+      "activation",
+      "transformation",
+      "utility"
+    ]
+  }
+}

@@ -4,11 +4,21 @@
   "sources": [
     {
       "ref": "agatha-obviously-archive-brief"
+    },
+    {
+      "ref": "agatha-obviously-recurring-cast-brief"
     }
   ],
   "animatedSeriesId": "agatha-obviously",
   "slug": "maya",
   "fullName": "Maya",
   "characterGroup": "Humans",
-  "species": "Human"
+  "species": "Human",
+  "age": "Child",
+  "narrativeRole": "Agatha’s best friend",
+  "personality": "Athletic, adventurous, competitive and outspoken. Maya openly disagrees with Agatha.",
+  "bodyLanguage": "Energetic and athletic.",
+  "relationshipIds": [
+    "agatha-obviously-agatha-maya"
+  ]
 }
